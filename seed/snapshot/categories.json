@@ -1,0 +1,114 @@
+{
+  "temizleme": {
+    "slug": "temizleme",
+    "ad": {
+      "tr": "Temizleme",
+      "en": "Cleaning",
+      "ar": "التنظيف",
+      "ru": "Очистители"
+    },
+    "aciklama": {
+      "tr": "Fren, motor, kontak, karbüratör, EGR ve partikül filtresi temizleyicileri; servis ve atölyeler için profesyonel temizleme spreyleri.",
+      "en": "Brake, engine, contact, carburettor, EGR and particulate filter cleaners — professional cleaning sprays for workshops and service centres."
+    },
+    "sira": 1
+  },
+  "endustriyel": {
+    "slug": "endustriyel",
+    "ad": {
+      "tr": "Endüstriyel",
+      "en": "Industrial",
+      "ar": "صناعي",
+      "ru": "Промышленные средства"
+    },
+    "aciklama": {
+      "tr": "Çok amaçlı bakım, pas sökücü, kalıp ayırıcı, gazaltı kaynak spreyi, el temizleme kremi ve lastik tamir kiti.",
+      "en": "Multi-purpose care, rust remover, mould release, MIG/MAG welding spray, hand cleaning cream and tyre repair kit."
+    },
+    "sira": 2
+  },
+  "oto-kozmetik": {
+    "slug": "oto-kozmetik",
+    "ad": {
+      "tr": "Oto Kozmetik",
+      "en": "Car Cosmetics",
+      "ar": "العناية بالسيارات",
+      "ru": "Автокосметика"
+    },
+    "aciklama": {
+      "tr": "Lastik ve jant temizleyiciler, torpido parlatıcılar, plastik yenileyici, oto şampuanı ve iç mekân detay temizleyiciler.",
+      "en": "Tyre and wheel cleaners, dashboard polishes, plastic restorer, car shampoo and interior detail cleaners."
+    },
+    "sira": 3
+  },
+  "katki": {
+    "slug": "katki",
+    "ad": {
+      "tr": "Katkı",
+      "en": "Additives",
+      "ar": "الإضافات",
+      "ru": "Присадки"
+    },
+    "aciklama": {
+      "tr": "Benzin, dizel ve LPG yakıt katkıları, motor içi temizleme, yağ katkısı, radyatör ve yağ sızıntı önleyiciler.",
+      "en": "Petrol, diesel and LPG fuel additives, engine flush, oil additive, radiator and oil stop-leak products."
+    },
+    "sira": 4
+  },
+  "yaglayici": {
+    "slug": "yaglayici",
+    "ad": {
+      "tr": "Yağlayıcı",
+      "en": "Lubricants",
+      "ar": "مواد التشحيم",
+      "ru": "Смазки"
+    },
+    "aciklama": {
+      "tr": "Sıvı gres, silikon sprey ve zincir yağlayıcı.",
+      "en": "Liquid grease, silicone spray and chain lubricant."
+    },
+    "sira": 5
+  },
+  "insaat": {
+    "slug": "insaat",
+    "ad": {
+      "tr": "İnşaat",
+      "en": "Construction",
+      "ar": "البناء",
+      "ru": "Строительство"
+    },
+    "aciklama": {
+      "tr": "Poliüretan köpük, silikon, mastik ve 2K MDF kit yapıştırıcı.",
+      "en": "Polyurethane foam, silicone, sealant and 2K MDF glue kit."
+    },
+    "sira": 6
+  },
+  "sprey-boya": {
+    "slug": "sprey-boya",
+    "ad": {
+      "tr": "Sprey Boya",
+      "en": "Spray Paint",
+      "ar": "دهانات بخاخ",
+      "ru": "Аэрозольные краски"
+    },
+    "aciklama": {
+      "tr": "Akrilik, metalik, floresan, ısıya dayanıklı, jant, tampon, astar, vernik ve traktör sprey boyaları.",
+      "en": "Acrylic, metallic, fluorescent, heat-resistant, wheel, bumper, primer, lacquer and tractor spray paints."
+    },
+    "sira": 7
+  },
+  "tekstil": {
+    "slug": "tekstil",
+    "ad": {
+      "tr": "Tekstil",
+      "en": "Textile",
+      "ar": "المنسوجات",
+      "ru": "Текстиль"
+    },
+    "aciklama": {
+      "tr": "Mikrofiber temizlik ve cam bezleri, güderi, kurulama bezleri ve yıkama eldiveni.",
+      "en": "Microfibre cleaning and glass cloths, chamois, drying towels and wash mitt."
+    },
+    "sira": 8
+  }
+}

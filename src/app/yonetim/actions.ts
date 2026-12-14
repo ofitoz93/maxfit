@@ -345,3 +345,18 @@ export async function refreshSite() {
   await guard();
   invalidateCatalog();
 }
+
+/* ---------------- İlk veri yüklemesi ---------------- */
+/** Boş veritabanına katalog verisini yazar; dolu koleksiyonlara dokunmaz. */
+export async function loadCatalog() {
+  await guard();
+  if (!db.isSupabase()) return;
+  for (const col of ["products", "categories", "settings", "dealerGroups"] as const) {
+    if ((await db.list(col)).length) continue;
+    await db.putMany(
+      col,
+      Object.entries(db.SNAPSHOT[col]).map(([id, data]) => ({ id, data })),
+    );
+  }
+  invalidateCatalog();
+}

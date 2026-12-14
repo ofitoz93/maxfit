@@ -1,0 +1,4645 @@
+{
+  "fren-balata-ve-parca-temizleme-spreyi": {
+    "id": "fren-balata-ve-parca-temizleme-spreyi",
+    "slug": "fren-balata-ve-parca-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 1,
+    "aktif": true,
+    "ad": {
+      "tr": "Fren Balata ve Parça Temizleme Spreyi",
+      "en": "Brake and Clutch Cleaner Spray",
+      "ar": "بخاخ تنظيف الفرامل وأجزاء القابض",
+      "ru": "Очиститель тормозов и деталей сцепления"
+    },
+    "aciklama": {
+      "tr": "Fren sisteminde yer alan kaliper ve balatalar, diskler, kampanalar, fren merkez silindiri, mengeneler, yaylar ve debriyaj parçalarını temizler, tutma özelliğini artırır. Özel formülü sayesinde toz ile birleşerek katman oluşturmuş gres, katran ve diğer yağların fazla efor sarf etmeden temizlenmesi sağlar. Ambalajı 180° baş aşağı çevirerek de kullanabilirsiniz.",
+      "en": "It cleans calipers and linings, discs, drums, brake center cylinder, clamps, springs and clutch parts in the brake system and increases the holding feature. Thanks to its special formula, it provides cleaning of grease, tar and other oils that have formed layers by combining with dust without much effort. You can also use the package by turning it 180 ° upside down.",
+      "ar": "ينظّف الكاليبرات والفحمات والأقراص والطبول والأسطوانة الرئيسية للفرامل والمشابك والنوابض وأجزاء القابض، ويحسّن قوة التماسك. بفضل تركيبته الخاصة يزيل الشحوم والقطران والزيوت المتراكمة مع الغبار دون جهد. يمكن استخدام العبوة مقلوبة بزاوية 180°.",
+      "ru": "Очищает суппорты, колодки, диски, барабаны, главный тормозной цилиндр, скобы, пружины и детали сцепления, улучшая сцепление тормозной системы. Благодаря специальной формуле без особых усилий удаляет смазку, гудрон и масла, образовавшие слои вместе с пылью. Баллон можно использовать, перевернув на 180°."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "fren-balata-ve-parca-temizleme-spreyi-1",
+        "ad": "FREN BALATA TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "fren-balata-ve-parca-temizleme-spreyi-2",
+        "ad": "FREN BALATA TEMİZLEME SIVISI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "fren-balata-ve-parca-temizleme-spreyi-3",
+        "ad": "FREN BALATA TEMİZLEME SIVISI",
+        "olcu": "60 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/fren-balata-ve-parca-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 5,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "premium-fren-balata-temizleme-spreyi": {
+    "id": "premium-fren-balata-temizleme-spreyi",
+    "slug": "premium-fren-balata-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 2,
+    "aktif": true,
+    "ad": {
+      "tr": "Premium Fren Balata Temizleme Spreyi",
+      "en": "Premium Brake Cleaner Spray",
+      "ar": "بخاخ تنظيف الفرامل بريميوم",
+      "ru": "Очиститель тормозов Premium"
+    },
+    "aciklama": {
+      "tr": "Yoğun tempoda çalışan oto servisleri ve bakım atölyeleri için geliştirilmiş ileri seviye temizleme formülüdür. Kaliper, balata, disk, kampana ve debriyaj parçalarındaki yağ, gres, toz ve fren tozu birikintilerini hızla çözer, kalıntı bırakmadan kurur. Fren sistemi bakımını her gün yapan ustaların ihtiyaçlarına göre hazırlanmış, kullanıcı dostu bir formüle sahiptir.",
+      "en": "An advanced cleaning formula developed for busy auto services and maintenance workshops. It quickly dissolves oil, grease, dust and brake dust deposits on calipers, linings, discs, drums and clutch parts and dries without leaving residue. Its user-friendly formula is designed for professionals who service brake systems every day.",
+      "ar": "تركيبة تنظيف متطورة لمراكز الصيانة وورش السيارات المزدحمة. يذيب بسرعة الزيوت والشحوم والغبار ورواسب الفرامل على الكاليبرات والفحمات والأقراص والطبول وأجزاء القابض، ويجف دون ترك بقايا. صُمّم للمحترفين الذين يصونون أنظمة الفرامل يومياً.",
+      "ru": "Усовершенствованная очищающая формула для загруженных автосервисов и мастерских. Быстро растворяет масло, смазку, пыль и тормозные отложения на суппортах, колодках, дисках, барабанах и деталях сцепления и высыхает без остатка. Удобная формула создана для профессионалов, ежедневно обслуживающих тормозные системы."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "premium-fren-balata-temizleme-spreyi-1",
+        "ad": "FREN BALATA TEMİZLEME SPREYİ – PREMIUM",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "premium-fren-balata-temizleme-spreyi-2",
+        "ad": "FREN BALATA TEMİZLEME LİKİTİ – PREMIUM",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "premium-fren-balata-temizleme-spreyi-3",
+        "ad": "FREN BALATA TEMİZLEME LİKİTİ – PREMIUM",
+        "olcu": "60 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/premium-fren-balata-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 5,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "kontak-temizleme-spreyi": {
+    "id": "kontak-temizleme-spreyi",
+    "slug": "kontak-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 3,
+    "aktif": true,
+    "ad": {
+      "tr": "Kontak Temizleme Spreyi",
+      "en": "Contact Cleaner",
+      "ar": "منظف التلامسات الكهربائية",
+      "ru": "Очиститель контактов"
+    },
+    "aciklama": {
+      "tr": "Elektrik ve elektronik parçaları toz, yağ ve diğer kirlerden temizlemek için kullanılır. Hızlı uçucu olduğundan yüzeyde kalıntı bırakmaz. Nem, pas ve korozyon gibi dış etkilere karşı direnç sağlar. Elektrik ve elektronik devrelerdeki sorunları çözmede yardımcı olur. Yüzey temizlendikten sonra tekrar yağlama gerekebilir. Periyodik uygulamalar parça ömrünün uzamasını sağlayabilir.",
+      "en": "A strong and fast, non-smearing cleaner that can be used for all kinds of mechanical and electrical parts. Improves electrical conductivity and reduces friction and wear. Moisture, rust and corrosion proof. It helps to reduce problems in electrical and electronic circuits. Re-lubrication may be necessary. Periodic cleaning may prolong life expectancy.",
+      "ar": "منظف قوي وسريع لا يترك أثراً، مناسب لجميع الأجزاء الميكانيكية والكهربائية. يحسّن التوصيل الكهربائي ويقلّل الاحتكاك والتآكل، ويحمي من الرطوبة والصدأ. يساعد على الحد من أعطال الدوائر الكهربائية والإلكترونية. قد يلزم إعادة التشحيم، والتنظيف الدوري يطيل العمر.",
+      "ru": "Сильный и быстрый очиститель без разводов для любых механических и электрических деталей. Улучшает электропроводность, снижает трение и износ. Защищает от влаги, ржавчины и коррозии, помогает устранить неполадки в электрических и электронных цепях. Может потребоваться повторная смазка. Регулярная очистка продлевает срок службы."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "kontak-temizleme-spreyi-1",
+        "ad": "KONTAK TEMİZLEYİCİ (YAĞSIZ)",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "kontak-temizleme-spreyi-2",
+        "ad": "KONTAK TEMİZLEYİCİ (YAĞLI)",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/kontak-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 6,
+    "kontrolGerekli": true,
+    "notlar": [
+      "EN açıklama TR ile birebir değil: EN'de 'elektrik iletkenliğini artırır, sürtünme ve aşınmayı azaltır' iddiası var, TR'de yok."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "motor-temizleme-spreyi": {
+    "id": "motor-temizleme-spreyi",
+    "slug": "motor-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 4,
+    "aktif": true,
+    "ad": {
+      "tr": "Motor Temizleme Spreyi",
+      "en": "Engine Cleaner Spray",
+      "ar": "بخاخ تنظيف المحرك",
+      "ru": "Очиститель двигателя"
+    },
+    "aciklama": {
+      "tr": "Motor üzerindeki yağ, gres ve inatçı kirlere çok hızlı bir şekilde nüfuz ederek, kirleri çözer. Motor aksamında herhangi bir bölüme zarar vermez. Akü, distribütör, alternatör gibi elektrik parçaları kapattıktan sonra uygulama yapılır. Temizliğin yanında, parlak ve yeni bir görüntü sağlar.",
+      "en": "Powerful emulsifying degreaser that dissolves rapidly into all types of oil, grease and stubborn dirt from parts under the hood. Can be sprayed towards to all engine parts after turning off the electrical parts. In addition to cleaning, it also gives a shiny look.",
+      "ar": "مزيل شحوم مستحلب قوي يذيب بسرعة الزيوت والشحوم والأوساخ العنيدة في حجرة المحرك. يُرش على جميع أجزاء المحرك بعد فصل الأجزاء الكهربائية، ويمنح لمعاناً إضافة إلى التنظيف.",
+      "ru": "Мощный эмульгирующий обезжириватель, быстро растворяющий масло, смазку и стойкие загрязнения на деталях под капотом. После отключения электрооборудования можно наносить на все детали двигателя. Помимо очистки придаёт блеск."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "motor-temizleme-spreyi-1",
+        "ad": "MOTOR TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "motor-temizleme-spreyi-2",
+        "ad": "MOTOR TEMİZLEME SIVISI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/motor-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 6,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "bogaz-kelebek-ve-karburator-temizleme-spreyi": {
+    "id": "bogaz-kelebek-ve-karburator-temizleme-spreyi",
+    "slug": "bogaz-kelebek-ve-karburator-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 5,
+    "aktif": true,
+    "ad": {
+      "tr": "Boğaz Kelebek ve Karbüratör Temizleme Spreyi",
+      "en": "Throttle Body Choke and Carburettor Cleaner Spray",
+      "ar": "منظف بوابة الخانق والكاربريتر",
+      "ru": "Очиститель дроссельной заслонки и карбюратора"
+    },
+    "aciklama": {
+      "tr": "Boğaz Kelebek ve Karbüratör Temizleyici karbüratör performansını sökmeden artırmak ve sistemi temiz tutmaya yardım eder. Karbüratördeki birikintilerini hızlıca çözer. Reçine, cila, vernik, zift ve yakıt lekelerini çıkarır. Katalitik konvertör ve oksijen sensörüne zarar vermez. Hidrokarbon emisyonlarını azaltır ve katalitik konvertörsüz araçların kirliliğini kontrol eder. Bakım zamanından tasarruf sağlar. Tel zımpara ihtiyacını ortadan kaldırır, böylece yumuşak metal alaşımına zararı engeller. Aerosol 360° yukardan aşağıya sprey valfine ve eklenerek kullanılan iğne delikleri uygulamayı sağlayan uzatma hortumuna sahiptir.",
+      "en": "Throttle body choke and carburetor cleaner helps increasing carburetor performance without disassembling and keep the system clean. It decomposes residues in the carburetor quickly. It removes resin, varnish, tar and fuel stains. It does not harm catalytic convertor and oxygen sensor. It reduces hydrocarbon emissions and controls the pollutants of vehicles without catalytic convertors. It saves maintenance time. It eliminates the need for wire sandpaper, avoiding any harmful impact on soft metal alloy. Aerosol 360° has top to bottom spray valve and an extension hose that enables application of needle punch that can be used by attaching.",
+      "ar": "يرفع أداء الكاربريتر دون فكّه ويحافظ على نظافة النظام. يذيب الرواسب بسرعة ويزيل الصمغ والورنيش والقطران وبقع الوقود. آمن على المحوّل الحفاز وحساس الأكسجين ويقلّل انبعاثات الهيدروكربونات. يوفّر وقت الصيانة ويغني عن الصنفرة دون الإضرار بالسبائك اللينة. صمام 360° للرش في أي وضع مع أنبوب تمديد.",
+      "ru": "Повышает производительность карбюратора без разборки и поддерживает систему в чистоте. Быстро растворяет отложения, удаляет смолы, лаки, гудрон и следы топлива. Безопасен для каталитического нейтрализатора и кислородного датчика, снижает выбросы углеводородов. Экономит время обслуживания и избавляет от необходимости шлифовки, не повреждая мягкие сплавы. Клапан 360° позволяет распылять в любом положении; в комплекте удлинительная трубка."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "bogaz-kelebek-ve-karburator-temizleme-spreyi-1",
+        "ad": "BOĞAZ KELEBEK VE KARBÜRATÖR TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "bogaz-kelebek-ve-karburator-temizleme-spreyi-2",
+        "ad": "BOĞAZ KELEBEK VE KARBÜRATÖR TEMİZLEME SIVISI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/bogaz-kelebek-ve-karburator-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 7,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "akismetre-temizleme-spreyi": {
+    "id": "akismetre-temizleme-spreyi",
+    "slug": "akismetre-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 6,
+    "aktif": true,
+    "ad": {
+      "tr": "Akışmetre Temizleme Spreyi",
+      "en": "Air Flow Sensor Cleaner Spray",
+      "ar": "منظف حساس تدفق الهواء",
+      "ru": "Очиститель датчика массового расхода воздуха"
+    },
+    "aciklama": {
+      "tr": "Modern enjektörlü motorlarda kullanılan hava akış sensörlerinin zamanla düşen performansını iyileştirir ve ilk değerlerine getirir. Çevre koruma kurallarına uygundur. Yüksek saflıkta, çabuk kuruyan hassas temizleyici, naftalı solventler içerir. İnsan ve çevreye zararlı; klorlü, glikol, eter bileşimleri içermez.",
+      "en": "It improves the decreasing performance of the airflow sensors of modern injection engines and sets them back to their defaults. It is appropriate to the environment protection rules. It includes quick-drying, sensitive cleaning naphtha solvents. It has no insanitary ingredients like chlorine, glycol, and ether.",
+      "ar": "يعيد أداء حساسات تدفق الهواء في محركات الحقن الحديثة إلى قيمها الأصلية. متوافق مع قواعد حماية البيئة، ويحتوي على مذيبات نفثا سريعة الجفاف ولطيفة، وخالٍ من الكلور والغليكول والإيثر.",
+      "ru": "Восстанавливает снизившуюся эффективность датчиков расхода воздуха современных инжекторных двигателей до заводских значений. Соответствует требованиям охраны окружающей среды. Содержит быстросохнущие деликатные очищающие растворители на основе нафты, не содержит хлора, гликоля и эфира."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "akismetre-temizleme-spreyi-1",
+        "ad": "AKIŞMETRE TEMİZLEME SPREYİ",
+        "olcu": "200 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/akismetre-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 7,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "pfte-partikul-filtre-temizleme-spreyi": {
+    "id": "pfte-partikul-filtre-temizleme-spreyi",
+    "slug": "pfte-partikul-filtre-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 7,
+    "aktif": true,
+    "ad": {
+      "tr": "PFTE Partikül Filtre Temizleme Spreyi",
+      "en": "Particulate Filter Cleaner Spray",
+      "ar": "بخاخ تنظيف فلتر الجسيمات (DPF)",
+      "ru": "Очиститель сажевого фильтра (спрей)"
+    },
+    "aciklama": {
+      "tr": "Ürünümüz partikül filtresine sahip tüm mazotlu araçlarda, filtrenin sökülmeden, araç üzerinde temizlenmesini sağlar. Partikül filtresinin özgün yapısını korur, yüksek tamir masraflarının önüne geçer. İs ve kurum atımlarını azaltır. Kurum tıkanıklığıyla oluşan güç kaybı duman, cambus sistemi arıza kayıtlarını giderir.",
+      "en": "Our product ensures that all diesel vehicles with particulate filters are cleaned on the vehicle without removing the filter. It preserves the original structure of the particle filter and prevents high repair costs. It reduces soot and soot removal. The power loss caused by the soot congestion eliminates the smoke, cambus system fault records.",
+      "ar": "ينظّف فلتر الجسيمات في سيارات الديزل دون فكّه، ويحافظ على بنيته الأصلية ويجنّبك تكاليف الإصلاح المرتفعة. يقلّل السخام ويزيل فقدان القدرة والدخان الناتجين عن الانسداد وما يرتبط بهما من أخطاء في النظام.",
+      "ru": "Позволяет очищать сажевый фильтр дизельных автомобилей без его снятия. Сохраняет исходную структуру фильтра и помогает избежать дорогостоящего ремонта. Уменьшает количество сажи, устраняет потерю мощности и дымность, вызванные засорением, а также связанные с этим ошибки в системе."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "pfte-partikul-filtre-temizleme-spreyi-1",
+        "ad": "PFTE PARTİKÜL FİLTRE TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/pfte-partikul-filtre-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 8,
+    "kontrolGerekli": true,
+    "notlar": [
+      "'PFTE' kısaltması katalogda açıklanmıyor (DPF/partikül filtre olabilir). Teyit bekliyor."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "etiket-sokucu": {
+    "id": "etiket-sokucu",
+    "slug": "etiket-sokucu",
+    "kategori": "temizleme",
+    "sira": 8,
+    "aktif": true,
+    "ad": {
+      "tr": "Etiket Sökücü",
+      "en": "Label Remover",
+      "ar": "مزيل الملصقات",
+      "ru": "Средство для удаления этикеток"
+    },
+    "aciklama": {
+      "tr": "Yüzeylerde bulunan kağıt etiketleri, yapışkan kalıntılarını ve sticker izlerini hızlı ve etkili bir şekilde gidermek için özel olarak geliştirilmiş profesyonel bir üründür. Özel formülü sayesinde yüzeye derinlemesine nüfuz ederek etiket ve yapışkan kalıntılarını kolayca çözer; yüzeyde leke veya iz bırakmadan temiz bir görünüm sağlar. Aşındırıcı olmayan yapısı sayesinde boyalı yüzeyler başta olmak üzere metal, plastik, cam ve birçok farklı yüzeyde güvenle kullanılabilir. Pratik aerosol yapısı sayesinde zorlu etiket ve yapışkan kalıntılarının temizlenmesini kolaylaştırarak hızlı ve zahmetsiz bir kullanım sunar.",
+      "en": "Label Remover Spray is a professional product specially developed to quickly and effectively remove paper labels, adhesive residues and sticker marks from various surfaces. Its specially formulated solution penetrates deep into the residue, helping dissolve labels and adhesives easily while leaving the surface clean and free from stains or marks. Thanks to its non-abrasive formula, it can be safely used on painted surfaces as well as metal, plastic, glass and many other materials. Its convenient aerosol format makes removing stubborn labels and adhesive residues quick, easy and hassle-free.",
+      "ar": "بخاخ احترافي لإزالة الملصقات الورقية وبقايا الغراء وآثار الستيكرات بسرعة وفعالية. يتغلغل في البقايا ويذيب الغراء بسهولة تاركاً السطح نظيفاً دون بقع. تركيبته غير الكاشطة آمنة على الأسطح المطلية والمعادن والبلاستيك والزجاج وغيرها.",
+      "ru": "Профессиональный спрей для быстрого и эффективного удаления бумажных этикеток, остатков клея и следов наклеек с различных поверхностей. Глубоко проникает в остатки, легко растворяет клей и оставляет поверхность чистой, без пятен. Неабразивная формула безопасна для окрашенных поверхностей, металла, пластика, стекла и многих других материалов."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "etiket-sokucu-1",
+        "ad": "ETİKET SÖKÜCÜ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/etiket-sokucu.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 8,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "endustriyel-parca-temizleme-spreyi": {
+    "id": "endustriyel-parca-temizleme-spreyi",
+    "slug": "endustriyel-parca-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 9,
+    "aktif": true,
+    "ad": {
+      "tr": "Endüstriyel Parça Temizleme Spreyi",
+      "en": "Industrial Parts Cleaner Spray",
+      "ar": "بخاخ تنظيف القطع الصناعي",
+      "ru": "Промышленный очиститель деталей"
+    },
+    "aciklama": {
+      "tr": "Ağır sanayiden küçük atölyelere kadar her türlü metal yüzeyde biriken zorlu kirleri temizlemek için üretilmiş profesyonel bir formüldür. Metal işleme atölyeleri, tamir istasyonları, tersaneler ve makine bakım ünitelerinde mükemmel sonuç verir. Kemikleşmiş yağ, gres, zift ve diğer kalıntıları saniyeler içinde çözer.",
+      "en": "A professional formula for removing the toughest contamination on all metal surfaces, from heavy industry to small workshops. It gives excellent results in metalworking shops, repair stations, shipyards and machine maintenance units. It dissolves hardened oil, grease, tar and other residues in seconds.",
+      "ar": "تركيبة احترافية لإزالة أصعب الأوساخ عن جميع الأسطح المعدنية، من الصناعات الثقيلة إلى الورش الصغيرة. نتائج ممتازة في ورش المعادن ومحطات الإصلاح وأحواض بناء السفن وصيانة الآلات. يذيب الزيوت والشحوم والقطران المتصلبة في ثوانٍ.",
+      "ru": "Профессиональная формула для удаления самых сложных загрязнений со всех металлических поверхностей — от тяжёлой промышленности до небольших мастерских. Отлично работает в металлообработке, на станциях ремонта, верфях и в службах обслуживания оборудования. За секунды растворяет затвердевшее масло, смазку, гудрон и другие отложения."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "endustriyel-parca-temizleme-spreyi-1",
+        "ad": "ENDÜSTRİYEL PARÇA TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "endustriyel-parca-temizleme-spreyi-2",
+        "ad": "ENDÜSTRİYEL PARÇA TEMİZLEME SIVISI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/endustriyel-parca-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 9,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "zincir-temizleme-spreyi": {
+    "id": "zincir-temizleme-spreyi",
+    "slug": "zincir-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 10,
+    "aktif": true,
+    "ad": {
+      "tr": "Zincir Temizleme Spreyi",
+      "en": "Chain Cleaner Spray",
+      "ar": "بخاخ تنظيف السلاسل",
+      "ru": "Очиститель цепей"
+    },
+    "aciklama": {
+      "tr": "Endüstriyel yağ ve gres kirlerini hızla temizlemek için geliştirilmiş etkili bir temizleyicidir. Tüm metal yüzeylerdeki ağır kirleri kolayca çözer ve metal alaşımlarına uygundur. Uygulama sonrası yüzeyde kalıntı bırakmaz; böylece temizlenen zincir ve parçalar hemen kullanılabilir.",
+      "en": "An effective cleaner developed to quickly remove industrial oil and grease contamination. It easily dissolves heavy dirt on all metal surfaces and is suitable for metal alloys. It leaves no residue after application, so cleaned chains and parts can be used immediately.",
+      "ar": "منظف فعّال لإزالة الزيوت والشحوم الصناعية بسرعة. يذيب الأوساخ الثقيلة على جميع الأسطح المعدنية ومناسب للسبائك. لا يترك بقايا، فيمكن استخدام السلاسل والقطع فور تنظيفها.",
+      "ru": "Эффективный очиститель для быстрого удаления промышленных масел и смазок. Легко растворяет сильные загрязнения на всех металлических поверхностях и подходит для металлических сплавов. Не оставляет остатков — очищенные цепи и детали можно сразу использовать."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "zincir-temizleme-spreyi-1",
+        "ad": "ZİNCİR TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "zincir-temizleme-spreyi-2",
+        "ad": "ZİNCİR TEMİZLEME SIVISI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/zincir-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 9,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "paslanmaz-bakim-spreyi": {
+    "id": "paslanmaz-bakim-spreyi",
+    "slug": "paslanmaz-bakim-spreyi",
+    "kategori": "temizleme",
+    "sira": 11,
+    "aktif": true,
+    "ad": {
+      "tr": "Paslanmaz Bakım Spreyi",
+      "en": "Stainless Steel Care Spray",
+      "ar": "بخاخ العناية بالستانلس ستيل",
+      "ru": "Спрей для ухода за нержавеющей сталью"
+    },
+    "aciklama": {
+      "tr": "Çelik ve inoks gibi hassas yüzeylerin temizliği için geliştirilmiş profesyonel bir üründür. İnoks yüzeylerdeki kirleri temizlemekle kalmaz, mükemmel bir parlaklık kazandırır. Ev ve otellerdeki beyaz eşyalarda, ankastre fırın, buzdolabı ve davlumbazlarda biriken lekeleri zahmetsizce çıkarır.",
+      "en": "A professional product developed for cleaning delicate surfaces such as steel and stainless steel. It not only removes dirt from stainless surfaces but also gives them an excellent shine. It effortlessly removes stains from household and hotel appliances, built-in ovens, refrigerators and cooker hoods.",
+      "ar": "منتج احترافي لتنظيف الأسطح الحساسة من الفولاذ والستانلس ستيل. يزيل الأوساخ ويمنح لمعاناً ممتازاً، ويزيل البقع بسهولة عن الأجهزة المنزلية والفندقية والأفران المدمجة والثلاجات وشفاطات المطبخ.",
+      "ru": "Профессиональное средство для очистки деликатных поверхностей из стали и нержавеющей стали. Не только удаляет загрязнения, но и придаёт отличный блеск. Без усилий удаляет пятна с бытовой и гостиничной техники, встроенных духовок, холодильников и вытяжек."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "paslanmaz-bakim-spreyi-1",
+        "ad": "PASLANMAZ BAKIM SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "paslanmaz-bakim-spreyi-2",
+        "ad": "PASLANMAZ BAKIM SIVISI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/paslanmaz-bakim-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 10,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "zift-ve-katran-temizleme-spreyi": {
+    "id": "zift-ve-katran-temizleme-spreyi",
+    "slug": "zift-ve-katran-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 12,
+    "aktif": true,
+    "ad": {
+      "tr": "Zift ve Katran Temizleme Spreyi",
+      "en": "Tar Remover Spray",
+      "ar": "بخاخ إزالة القار والزفت",
+      "ru": "Очиститель битума и гудрона"
+    },
+    "aciklama": {
+      "tr": "Otomobil ve kamyon gibi kara araçlarında yol şartlarından dolayı oluşan inatçı kirleri temizlemek için özel olarak geliştirilmiştir. Zift ve katran lekelerinin yanı sıra uzun yollarda araca yapışan sinek ve böcek kalıntılarını ve inatçı kuş pisliklerini hızla çözer, boyaya zarar vermeden yüzeyi arındırır.",
+      "en": "Specially developed to remove stubborn dirt caused by road conditions on vehicles such as cars and trucks. In addition to tar and asphalt stains, it quickly dissolves insect residues and stubborn bird droppings stuck to the vehicle on long journeys, cleaning the surface without damaging the paint.",
+      "ar": "مطوّر لإزالة الأوساخ العنيدة الناتجة عن الطرق على السيارات والشاحنات. إلى جانب بقع القار والأسفلت يذيب بسرعة بقايا الحشرات وفضلات الطيور ويُنظّف السطح دون الإضرار بالطلاء.",
+      "ru": "Специально разработан для удаления стойких дорожных загрязнений с легковых и грузовых автомобилей. Помимо битума и асфальта быстро растворяет следы насекомых и птичий помёт, налипшие в дальних поездках, и очищает поверхность, не повреждая лакокрасочное покрытие."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "zift-ve-katran-temizleme-spreyi-1",
+        "ad": "ZİFT VE KATRAN TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "zift-ve-katran-temizleme-spreyi-2",
+        "ad": "ZİFT VE KATRAN TEMİZLEME LİKİTİ",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/zift-ve-katran-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 10,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "enjektor-temizleme-spreyi": {
+    "id": "enjektor-temizleme-spreyi",
+    "slug": "enjektor-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 13,
+    "aktif": true,
+    "ad": {
+      "tr": "Enjektör Temizleme Spreyi",
+      "en": "Injector Cleaner Spray",
+      "ar": "بخاخ تنظيف البخاخات (الإنجكتر)",
+      "ru": "Очиститель форсунок (спрей)"
+    },
+    "aciklama": {
+      "tr": "Karbüratör sistemlerinin hem dâhili hem de harici temizliği için özel solvent karışımlarından üretilmiş etkili bir üründür. Emiş kapakları, rölanti sistemleri ve gaz kelebeği gibi kritik noktalardaki kirleri saniyeler içinde çözer; ağır yağ ve karbon birikintilerini temizleyerek yakıt verimliliğini ve performansı artırır.",
+      "en": "An effective product made of special solvent blends for both internal and external cleaning of carburettor systems. It dissolves dirt at critical points such as intake valves, idle systems and the throttle body within seconds, and removes heavy oil and carbon deposits to improve fuel efficiency and performance.",
+      "ar": "منتج فعّال من مذيبات خاصة لتنظيف نظام الوقود داخلياً وخارجياً. يذيب في ثوانٍ الأوساخ عند صمامات السحب ونظام التباطؤ وبوابة الخانق، ويزيل رواسب الزيت والكربون لتحسين الأداء واستهلاك الوقود.",
+      "ru": "Эффективное средство на основе специальных растворителей для внутренней и внешней очистки топливной системы. За секунды растворяет загрязнения на впускных клапанах, в системе холостого хода и дроссельном узле, удаляет масляные и нагарные отложения, улучшая экономичность и мощность."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "enjektor-temizleme-spreyi-1",
+        "ad": "ENJEKTÖR TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "enjektor-temizleme-spreyi-2",
+        "ad": "ENJEKTÖR TEMİZLEME LİKİTİ",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/enjektor-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 11,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "egr-temizleme-spreyi": {
+    "id": "egr-temizleme-spreyi",
+    "slug": "egr-temizleme-spreyi",
+    "kategori": "temizleme",
+    "sira": 14,
+    "aktif": true,
+    "ad": {
+      "tr": "EGR Temizleme Spreyi",
+      "en": "EGR Cleaner Spray",
+      "ar": "بخاخ تنظيف صمام EGR",
+      "ru": "Очиститель клапана EGR"
+    },
+    "aciklama": {
+      "tr": "Dizel motorların hava emiş sistemini, hava akış sensörünü, emme manifoldunu, EGR ve turbo sistemlerini temizlemek üzere geliştirilmiştir. Periyodik servislerde emme manifoldu, emme subapları ve EGR valfinde kullanılması tavsiye edilir. Biriken kurumları temizleyerek motor ömrünü uzatır ve performansı geri kazandırır.",
+      "en": "Developed to clean the air intake system, air flow sensor, intake manifold, EGR and turbo systems of diesel engines. It is recommended for use on the intake manifold, intake valves and EGR valve during periodic services. By removing carbon deposits it extends engine life and restores performance.",
+      "ar": "لتنظيف نظام سحب الهواء وحساس تدفق الهواء ومشعب السحب وأنظمة EGR والتيربو في محركات الديزل. يُنصح به لمشعب السحب وصمامات السحب وصمام EGR أثناء الصيانة الدورية. يزيل رواسب الكربون ويطيل عمر المحرك ويعيد أداءه.",
+      "ru": "Разработан для очистки системы впуска, датчика расхода воздуха, впускного коллектора, систем EGR и турбонаддува дизельных двигателей. Рекомендуется для впускного коллектора, впускных клапанов и клапана EGR при плановом обслуживании. Удаляет нагар, продлевает срок службы двигателя и восстанавливает мощность."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "egr-temizleme-spreyi-1",
+        "ad": "EGR TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "egr-temizleme-spreyi-2",
+        "ad": "EGR TEMİZLEME LİKİTİ",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/egr-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 11,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "cok-amacli-bakim-spreyi": {
+    "id": "cok-amacli-bakim-spreyi",
+    "slug": "cok-amacli-bakim-spreyi",
+    "kategori": "endustriyel",
+    "sira": 15,
+    "aktif": true,
+    "ad": {
+      "tr": "Çok Amaçlı Bakım Spreyi",
+      "en": "Multi Purpose Care Spray",
+      "ar": "بخاخ العناية متعدد الاستخدامات",
+      "ru": "Многоцелевой спрей для ухода"
+    },
+    "aciklama": {
+      "tr": "Temizler, yağlar, korur, kalıntıları, yapışkanları çözerek, aşırı zor lekeleri gevşetir. Pastan dolayı sıkışan parçaları çözer. Paslı yüzeylere derinlemesine nüfuz ederek, gevşemelerini sağlar. Kolayca nüfuz eder. Yüzeylere çok iyi bir şekilde yayılır ve tutunur. En dar ve sıkışık yerlere nüfuz ederek yüzeyi dış etmenlere karşı korur. Su ve nemi uzaklaştırır. Otomotiv ve gemi sanayinde, elektrik kontaklarında, motorlarda suyun ve nemin istenmediği yerlerde mükemmel bir su itici olarak kullanılır. Korozyona karşı korur. Gıcırtı seslerini ortadan kaldırarak uzun bir süre sessiz çalışmalarını sağlar.",
+      "en": "Cleans, oils, preserves, solves residues and adhesives and loosens extremely difficult stains. It dissolves the jammed parts due to rust. It penetrates deeply into rusty surfaces and helps to loosen. Penetrates easily. It spreads and adheres very well to surfaces. Protects the surface against external factors by penetrating even into the narrowest and most congested places. It repels water and moisture. It is used as excellent water repellent in automotive and shipbuilding industries, electrical contacts, motors where water and moisture are not desired. Protects against corrosion. Provides silent operation for a long time by eliminating squeaking noises.",
+      "ar": "ينظّف ويزيّت ويحمي ويذيب الرواسب والمواد اللاصقة ويفكّ البقع الصعبة. يحرّر القطع العالقة بسبب الصدأ ويتغلغل في أضيق الأماكن. يلتصق جيداً بالأسطح ويطرد الماء والرطوبة، ويُستخدم في السيارات وبناء السفن والتلامسات الكهربائية والمحركات. يحمي من التآكل ويزيل الصرير لفترة طويلة.",
+      "ru": "Очищает, смазывает, консервирует, растворяет отложения и клей, ослабляет самые трудные загрязнения. Освобождает прикипевшие из-за ржавчины детали, глубоко проникает даже в самые узкие места. Хорошо распределяется и удерживается на поверхности, отталкивает воду и влагу. Используется как водоотталкивающее средство в автомобильной и судостроительной отрасли, для электрических контактов и двигателей. Защищает от коррозии и надолго устраняет скрип."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "cok-amacli-bakim-spreyi-1",
+        "ad": "ÇOK AMAÇLI BAKIM SPREYİ",
+        "olcu": "200 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "cok-amacli-bakim-spreyi-2",
+        "ad": "ÇOK AMAÇLI BAKIM SPREYİ",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "cok-amacli-bakim-spreyi-3",
+        "ad": "ÇOK AMAÇLI BAKIM SIVISI",
+        "olcu": "5 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "cok-amacli-bakim-spreyi-4",
+        "ad": "ÇOK AMAÇLI BAKIM SIVISI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/cok-amacli-bakim-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 13,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "pas-sokucu-sprey": {
+    "id": "pas-sokucu-sprey",
+    "slug": "pas-sokucu-sprey",
+    "kategori": "endustriyel",
+    "sira": 16,
+    "aktif": true,
+    "ad": {
+      "tr": "Pas Sökücü Sprey",
+      "en": "Rust Remover Spray",
+      "ar": "بخاخ مزيل الصدأ",
+      "ru": "Растворитель ржавчины"
+    },
+    "aciklama": {
+      "tr": "Su ve rutubetten kaynaklanan, pas yüzünden sıkışan metal yüzeylerin hepsinde kullanılır. Sıkışmış civata somunlar, el aletleri, kara ve deniz av malzemeleri, bisiklet, motorsiklet, kapı ve dolap menteşeleri ve bunun gibi tüm metal parçalar başlıca kullanım alanlarıdır. Pası giderdikten sonra, yüzeyde ince bir film tabakası oluşturarak daha sonraki evrelerdeki paslanmayı geciktirir. Plastik yüzeylere bir zarar vermez.",
+      "en": "Can be used on all metal surfaces affected by rust due to water and humidity. It’s mainly used on stuck nuts, bolts, hand tools, hunting equipment, bicycle and motorcycle parts, door and wardrobe hinges and all metal surfaces. Forms a thin layer after removes the rust to help delay rusting in future. Not harmful any plastic surfaces.",
+      "ar": "لجميع الأسطح المعدنية المتأثرة بالصدأ بسبب الماء والرطوبة: الصواميل والبراغي العالقة والعدد اليدوية وقطع الدراجات والمفصلات. بعد إزالة الصدأ يشكّل طبقة رقيقة تؤخّر عودته. آمن على الأسطح البلاستيكية.",
+      "ru": "Подходит для всех металлических поверхностей, поражённых ржавчиной из-за воды и влаги: прикипевших гаек и болтов, ручного инструмента, снаряжения, деталей велосипедов и мотоциклов, дверных и мебельных петель. После удаления ржавчины образует тонкий слой, замедляющий повторную коррозию. Безопасен для пластиковых поверхностей."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "pas-sokucu-sprey-1",
+        "ad": "PAS SÖKÜCÜ SPREY",
+        "olcu": "200 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "pas-sokucu-sprey-2",
+        "ad": "PAS SÖKÜCÜ SPREY",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "pas-sokucu-sprey-3",
+        "ad": "PAS SÖKÜCÜ SIVI",
+        "olcu": "5 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "pas-sokucu-sprey-4",
+        "ad": "PAS SÖKÜCÜ SPREY MOS2",
+        "olcu": "200 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "pas-sokucu-sprey-5",
+        "ad": "PAS SÖKÜCÜ SPREY MOS2",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "pas-sokucu-sprey-6",
+        "ad": "PAS SÖKÜCÜ SIVI MOS2",
+        "olcu": "5 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "pas-sokucu-sprey-7",
+        "ad": "PAS SÖKÜCÜ SIVI (+MOS2)",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/pas-sokucu-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 13,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "endustriyel-el-temizleme-kremi": {
+    "id": "endustriyel-el-temizleme-kremi",
+    "slug": "endustriyel-el-temizleme-kremi",
+    "kategori": "endustriyel",
+    "sira": 17,
+    "aktif": true,
+    "ad": {
+      "tr": "Endüstriyel El Temizleme Kremi",
+      "en": "Industrial Hand Cleaning Cream",
+      "ar": "كريم تنظيف اليدين الصناعي",
+      "ru": "Промышленный крем для очистки рук"
+    },
+    "aciklama": {
+      "tr": "Dermatolojik olarak test edilmiş ürünümüzün pH'ı nötrdür. Hoş portakal kokusu sayesinde temizlerken istenmeyen kokuları da yok eder. Zaman ve su tasarrufu sağlar, temizlik maliyetlerini düşürür. Özel pompası her basışta 3 gr ürün dozajlar. Lavaboları kirletmez, giderleri tıkamaz; çevre dostudur, %80'i doğada parçalanır. 5324 sayılı Kozmetik Kanunu hükümlerine göre üretilmiştir.",
+      "en": "The pH of our dermatologically tested product is neutral. Thanks to its pleasant orange scent, it also removes unwanted odors while cleaning. It is environmentally friendly: 80% of it can be dissolved in nature. Produced in accordance with the Cosmetics Act No. 5324.",
+      "ar": "منتج مختبر جلدياً بدرجة حموضة متعادلة. رائحة البرتقال المنعشة تزيل الروائح غير المرغوبة. صديق للبيئة: يتحلّل 80% منه في الطبيعة. مُنتَج وفق قانون مستحضرات التجميل التركي رقم 5324.",
+      "ru": "Дерматологически протестированное средство с нейтральным pH. Благодаря приятному апельсиновому аромату устраняет неприятные запахи. Экологичен: на 80% разлагается в природе. Произведено в соответствии с Законом о косметике № 5324 (Турция)."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "endustriyel-el-temizleme-kremi-1",
+        "ad": "ENDÜSTRİYEL EL TEMİZLEME KREMİ",
+        "olcu": "500 GR",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "endustriyel-el-temizleme-kremi-2",
+        "ad": "ENDÜSTRİYEL EL TEMİZLEME KREMİ",
+        "olcu": "3 KG",
+        "ozellik": null,
+        "koliAdet": 6,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "endustriyel-el-temizleme-kremi-3",
+        "ad": "ENDÜSTRİYEL EL TEMİZLEME KREMİ",
+        "olcu": "8 KG",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/endustriyel-el-temizleme-kremi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 14,
+    "kontrolGerekli": true,
+    "notlar": [
+      "EN açıklama TR'den kısa: pompa dozajı (3 gr), lavabo/gider ve zaman-su tasarrufu cümleleri EN'de yok."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "kalip-ayirici-sprey": {
+    "id": "kalip-ayirici-sprey",
+    "slug": "kalip-ayirici-sprey",
+    "kategori": "endustriyel",
+    "sira": 18,
+    "aktif": true,
+    "ad": {
+      "tr": "Kalıp Ayırıcı Sprey",
+      "en": "Mould Release Spray",
+      "ar": "بخاخ فاصل القوالب",
+      "ru": "Разделительная смазка для форм"
+    },
+    "aciklama": {
+      "tr": "Yanıcı olmayan özel formülü sayesinde endüstriyel kalıplama işlemlerinde güvenli ve etkili bir ayırıcıdır. Polietilen, polipropilen, akrilik ve poliüretan gibi pek çok polimerle uyumludur; bakalit, doğal kauçuk, nitril ve neopren kalıplarında da yüksek performans gösterir. Parçaların kalıptan sorunsuz ve hasarsız ayrılmasını sağlar.",
+      "en": "Thanks to its non-flammable special formula, it is a safe and effective release agent for industrial moulding. It is compatible with many polymers such as polyethylene, polypropylene, acrylic and polyurethane, and also performs well with bakelite, natural rubber, nitrile and neoprene moulds. It ensures parts release from the mould smoothly and without damage.",
+      "ar": "تركيبة خاصة غير قابلة للاشتعال، فاصل آمن وفعّال للقولبة الصناعية. متوافق مع البولي إيثيلين والبولي بروبيلين والأكريليك والبولي يوريثان، ويعمل جيداً مع قوالب الباكليت والمطاط الطبيعي والنتريل والنيوبرين. يضمن خروج القطع بسلاسة ودون تلف.",
+      "ru": "Негорючая специальная формула — безопасное и эффективное разделительное средство для промышленного формования. Совместима с полиэтиленом, полипропиленом, акрилом и полиуретаном, хорошо работает с формами из бакелита, натурального каучука, нитрила и неопрена. Обеспечивает лёгкое извлечение изделий без повреждений."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "kalip-ayirici-sprey-1",
+        "ad": "SİLİKON KALIP AYIRICI SPREY (YANMAZ)",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "kalip-ayirici-sprey-2",
+        "ad": "SİLİKONSUZ KALIP AYIRICI SPREY (YANMAZ)",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "kalip-ayirici-sprey-3",
+        "ad": "KALIP AYIRICI SİLİKONLU SPREY",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "kalip-ayirici-sprey-4",
+        "ad": "KALIP AYIRICI SİLİKONSUZ SPREY",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "kalip-ayirici-sprey-5",
+        "ad": "ŞEFFAF KALIP AYIRICI SİLİKONSUZ SPREY",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/kalip-ayirici-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 14,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Açıklama 'yanıcı olmayan' diyor; 5 varyanttan yalnızca 2'si '(YANMAZ)' etiketli. 'SİLİKON KALIP AYIRICI SPREY (YANMAZ)' ile 'KALIP AYIRICI SİLİKONLU SPREY' farkı belirtilmemiş."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "gazalti-kaynak-spreyi": {
+    "id": "gazalti-kaynak-spreyi",
+    "slug": "gazalti-kaynak-spreyi",
+    "kategori": "endustriyel",
+    "sira": 19,
+    "aktif": true,
+    "ad": {
+      "tr": "Gazaltı Kaynak Spreyi",
+      "en": "MIG/MAG Welding Spray",
+      "ar": "بخاخ لحام MIG/MAG",
+      "ru": "Антипригарный спрей для сварки MIG/MAG"
+    },
+    "aciklama": {
+      "tr": "Yanıcı olmayan hammadde ve itici gaz içeriği sayesinde kaynak işlemlerinde güvenli bir çalışma ortamı sunar. MIG ve MAG kaynak süreçleri için tasarlanmıştır. Kaynak sırasında oluşan cürufların torç memesine ve iş parçasına yapışmasını önler; temizlik süresini kısaltır ve verimliliği artırır.",
+      "en": "Thanks to its non-flammable raw materials and propellant, it provides a safe working environment during welding. It is designed for MIG and MAG welding processes. It prevents spatter from sticking to the torch nozzle and workpiece, shortening cleaning time and increasing productivity.",
+      "ar": "مواد خام ودافع غير قابلة للاشتعال لبيئة لحام آمنة. مصمم لعمليات MIG وMAG، يمنع التصاق الرذاذ بفوهة المشعل وقطعة العمل، فيقلّل وقت التنظيف ويرفع الإنتاجية.",
+      "ru": "Негорючее сырьё и пропеллент обеспечивают безопасную работу при сварке. Предназначен для процессов MIG и MAG. Предотвращает налипание брызг на сопло горелки и заготовку, сокращая время очистки и повышая производительность."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "gazalti-kaynak-spreyi-1",
+        "ad": "GAZALTI KAYNAK SPREY SİLİKONLU (YANMAZ)",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "gazalti-kaynak-spreyi-2",
+        "ad": "GAZALTI KAYNAK SPREY SİLİKONSUZ (YANMAZ)",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/gazalti-kaynak-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 15,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "kalip-koruma-sprey": {
+    "id": "kalip-koruma-sprey",
+    "slug": "kalip-koruma-sprey",
+    "kategori": "endustriyel",
+    "sira": 20,
+    "aktif": true,
+    "ad": {
+      "tr": "Kalıp Koruma Sprey",
+      "en": "Mould Protection Spray",
+      "ar": "بخاخ حماية القوالب",
+      "ru": "Защитный спрей для форм"
+    },
+    "aciklama": {
+      "tr": "Metaller için korozyona karşı uzun dönemli ve etkili bir koruma kalkanı sunar. Uygulandığı metal yüzeyde çabuk kurur ve tüm metal türlerine mükemmel şekilde tutunur. Özellikle sanayi tipi kalıpların depolanması veya sevkiyatı sırasında paslanmayı önlemek için idealdir.",
+      "en": "Provides a long-lasting and effective protective shield against corrosion for metals. It dries quickly on the metal surface and adheres perfectly to all types of metal. It is ideal for preventing rust during storage or shipment of industrial moulds.",
+      "ar": "درع واقٍ طويل الأمد ضد تآكل المعادن. يجف بسرعة ويلتصق بجميع أنواع المعادن، مثالي لمنع صدأ القوالب الصناعية أثناء التخزين والشحن.",
+      "ru": "Создаёт долговременный защитный барьер против коррозии металлов. Быстро высыхает и отлично держится на любых металлах. Идеален для защиты промышленных пресс-форм от ржавчины при хранении и транспортировке."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "kalip-koruma-sprey-1",
+        "ad": "KALIP KORUMA SPREY",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/kalip-koruma-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 15,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "lastik-tamir-kiti": {
+    "id": "lastik-tamir-kiti",
+    "slug": "lastik-tamir-kiti",
+    "kategori": "oto-kozmetik",
+    "sira": 21,
+    "aktif": true,
+    "ad": {
+      "tr": "Lastik Tamir Kiti",
+      "en": "Tyre Repair Kit",
+      "ar": "طقم إصلاح الإطارات",
+      "ru": "Набор для ремонта шин"
+    },
+    "aciklama": {
+      "tr": "Lastik Tamir Kiti, tüm binek otomobil, motosiklet, bisiklet, hafif ticari araç yada karavanlarda kullanılabilir. Lastik Tamir Spreyi acil durumlar için lastik patlamalarını tamir edici ve şişirici özellikte üretilmiştir. Zahmetli ve yorucu olan lastik değiştirme sorununu, bu sprey sayesinde pratik bir şekilde çözebilirsiniz. İçerisinde bulunan ve hava ile temas ettiğinde kauçuklaşan özel formülü ile patlayan lastiğinizi tamir eder ve 20 psi ’a kadar şişirebilir. Pratik, hızlı ve güvenilir bir üründür, lastiğe zarar vermez.",
+      "en": "Tire Repair Kit can be used on all passenger cars, motorcycles, bicycles, light commercial vehicles or caravans. Tire Repair Spray is produced to repair and inflate tire punctures for emergencies. With this spray, you can practically solve the troublesome and tiring problem of changing tires. With its special formula that rubberizes when in contact with air, it repairs your flat tire and can inflate it up to 20 psi. It is a practical, fast and reliable product, it does not damage the tire.",
+      "ar": "مناسب للسيارات والدراجات النارية والهوائية والمركبات التجارية الخفيفة والكرفانات. بخاخ لإصلاح ثقب الإطار ونفخه في حالات الطوارئ دون عناء تبديل العجلة. تركيبته تتحوّل إلى مطاط عند ملامسة الهواء فتسد الثقب وتنفخ الإطار حتى 20 psi. عملي وسريع وموثوق ولا يضر بالإطار.",
+      "ru": "Подходит для легковых автомобилей, мотоциклов, велосипедов, лёгких коммерческих автомобилей и караванов. Спрей предназначен для экстренного ремонта и подкачки проколотой шины, избавляя от утомительной замены колеса. Специальная формула, вулканизирующаяся при контакте с воздухом, герметизирует прокол и подкачивает шину до 20 psi. Практично, быстро, надёжно и не повреждает шину."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "lastik-tamir-kiti-1",
+        "ad": "LASTİK TAMİR KİTİ",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/lastik-tamir-kiti.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 17,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "detay-temizleme-kopuk-sprey": {
+    "id": "detay-temizleme-kopuk-sprey",
+    "slug": "detay-temizleme-kopuk-sprey",
+    "kategori": "oto-kozmetik",
+    "sira": 22,
+    "aktif": true,
+    "ad": {
+      "tr": "Detay Temizleme Köpük Sprey",
+      "en": "Interior Cleaning Detail Foam Spray",
+      "ar": "رغوة تنظيف المقصورة الداخلية",
+      "ru": "Пенный очиститель для салона"
+    },
+    "aciklama": {
+      "tr": "Her türlü kirlenmiş ve tozlanmış hassas yüzeyi saniyeler içinde arındırmak için özel olarak geliştirilmiş profesyonel bir üründür. Bu sprey, özellikle iz ve leke bırakmayan formülü sayesinde kullanıcıya kusursuz bir parlaklık sunar. Ayrıca, yoğun köpük yapısı yüzeydeki kirleri sararak temizlik sırasında çizilme oluşmasını tamamen engeller. Bu sayede araç iç konsollarından hassas bilgisayar ekranlarına kadar her noktada güvenle kullanılabilir.",
+      "en": "A professional product specially developed to remove dirt and dust from all types of delicate surfaces within seconds. Thanks to its residue-free and streak-free formula, this spray provides a flawless shine without leaving any marks or stains. Its rich foaming action encapsulates dirt on the surface, helping to prevent scratching during cleaning. This makes it safe to use on a wide range of surfaces, from vehicle interior dashboards to delicate computer screens.",
+      "ar": "منتج احترافي يزيل الأوساخ والغبار في ثوانٍ عن جميع الأسطح الحساسة. تركيبة بلا بقايا أو خطوط تمنح لمعاناً مثالياً. رغوته الكثيفة تحتجز الأوساخ وتمنع الخدوش، وهو آمن من لوحة القيادة حتى شاشات الكمبيوتر.",
+      "ru": "Профессиональное средство, за секунды удаляющее грязь и пыль с любых деликатных поверхностей. Формула без остатков и разводов обеспечивает безупречный блеск. Густая пена обволакивает загрязнения и помогает избежать царапин при очистке — подходит от приборной панели до экранов компьютеров."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "detay-temizleme-kopuk-sprey-1",
+        "ad": "DETAY TEMİZLEME KÖPÜK SPREY",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "detay-temizleme-kopuk-sprey-2",
+        "ad": "DETAY TEMİZLEME LİKİTİ",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/detay-temizleme-kopuk-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 17,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "lastik-temizleyici-ve-parlatici-sprey": {
+    "id": "lastik-temizleyici-ve-parlatici-sprey",
+    "slug": "lastik-temizleyici-ve-parlatici-sprey",
+    "kategori": "oto-kozmetik",
+    "sira": 23,
+    "aktif": true,
+    "ad": {
+      "tr": "Lastik Temizleyici ve Parlatıcı Sprey",
+      "en": "Tyre Cleaner and Polish Spray",
+      "ar": "بخاخ تنظيف وتلميع الإطارات",
+      "ru": "Очиститель и полироль для шин"
+    },
+    "aciklama": {
+      "tr": "Tüm tekerlekli taşıtların, lastik temizliği ve parlatılmasında kullanılır. İnce noktalara nüfuz etmiş kirleri temizler, eskimiş lastiği parlatır ve yeni bir görünüm sağlar. Çelik veya alaşım jantlara zarar vermez. İçeriği sayesinde mükemmel bir bakım sağlar. Sertleşmeyi engeller.",
+      "en": "Cleans and achieves a glossy appearance on tires of all wheeled vehicles. Cleans the dirt that’s penetrated in narrow and tight areas of the tire, gives a new shiny look. Does not harm steel and alloy wheel rims. It provides perfect maintenance for the tire. It prevents the hardening of tires.",
+      "ar": "ينظّف إطارات جميع المركبات ويمنحها مظهراً لامعاً. يزيل الأوساخ من الأماكن الضيقة ويعيد مظهر الإطار الجديد. لا يضر بالجنوط الفولاذية أو الألمنيوم، ويوفّر عناية مثالية ويمنع تصلّب الإطار.",
+      "ru": "Очищает шины всех колёсных транспортных средств и придаёт им глянцевый вид. Удаляет грязь из узких участков протектора, возвращает блеск новой шины. Безопасен для стальных и легкосплавных дисков, обеспечивает уход за шиной и предотвращает её затвердевание."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "lastik-temizleyici-ve-parlatici-sprey-1",
+        "ad": "LASTİK TEMİZLEYİCİ VE PARLATICI SPREY",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "lastik-temizleyici-ve-parlatici-sprey-2",
+        "ad": "LASTİK TEMİZLEYİCİ VE PARLATICI SIVI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/lastik-temizleyici-ve-parlatici-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 18,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "jant-temizleme-spreyi": {
+    "id": "jant-temizleme-spreyi",
+    "slug": "jant-temizleme-spreyi",
+    "kategori": "oto-kozmetik",
+    "sira": 24,
+    "aktif": true,
+    "ad": {
+      "tr": "Jant Temizleme Spreyi",
+      "en": "Wheel Cleaning",
+      "ar": "منظف الجنوط",
+      "ru": "Очиститель дисков"
+    },
+    "aciklama": {
+      "tr": "Jant üzerinde birikmiş yağ, balata tozu ve inatçı kirlere çok hızlı bir şekilde nüfuz ederek, kirleri çözer. Çelik veya alaşım jantlara hiçbir şekilde zarar vermez. Fren disklerini paslanmaya karşı korur. Temizliğin yanında parlaklık sağlar. Asit içermez.",
+      "en": "Powerful wheel rim cleaner that dissolves rapidly into all types of oil. Cleans brake pad dust and stubborn dirt. Can be sprayed towards to all types of steel or alloy wheels, does not harm to any part of the wheel. It protects brake discs against rusting. Provides shine as well as cleaning. It does not contain acid.",
+      "ar": "منظف قوي للجنوط يذيب الزيوت وغبار الفحمات والأوساخ العنيدة بسرعة. مناسب لجميع الجنوط الفولاذية والألمنيوم دون الإضرار بأي جزء، ويحمي أقراص الفرامل من الصدأ ويمنح لمعاناً. خالٍ من الأحماض.",
+      "ru": "Мощный очиститель колёсных дисков, быстро растворяющий масло, тормозную пыль и стойкие загрязнения. Подходит для стальных и легкосплавных дисков, не повреждает детали колеса. Защищает тормозные диски от ржавчины, придаёт блеск. Не содержит кислоты."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "jant-temizleme-spreyi-1",
+        "ad": "JANT TEMİZLEME SPREYİ",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "jant-temizleme-spreyi-2",
+        "ad": "JANT TEMİZLEME SIVISI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/jant-temizleme-spreyi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 18,
+    "kontrolGerekli": true,
+    "notlar": [
+      "EN ad 'WHEEL CLEANING' (ürün adı olarak 'Wheel Cleaner' daha doğal)."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "torpido-plastik-tampon-yenileyici": {
+    "id": "torpido-plastik-tampon-yenileyici",
+    "slug": "torpido-plastik-tampon-yenileyici",
+    "kategori": "oto-kozmetik",
+    "sira": 25,
+    "aktif": true,
+    "ad": {
+      "tr": "Torpido & Plastik Tampon Yenileyici",
+      "en": "Trim & Plastic Restorer",
+      "ar": "مجدّد البلاستيك والصدامات",
+      "ru": "Восстановитель пластика и бамперов"
+    },
+    "aciklama": {
+      "tr": "Özel formülü sayesinde plastik trimlerinizi hızla yeniler ve korur. Bu sprey, plastik parçaların zamanla kaybettiği canlılığı geri kazandırır. Özellikle güneş ışınları nedeniyle oluşan solma ve matlaşmayı anında giderir. Ayrıca plastik yüzeyler üzerinde şeffaf bir koruyucu tabaka oluşturur. Bu sayede aracınızın dış görünümünü çok daha uzun süre ilk günkü gibi koruyabilirsiniz.",
+      "en": "Thanks to its special formula, it quickly restores and protects your plastic trims. This spray brings back the vibrant appearance that plastic parts gradually lose over time. It instantly eliminates fading and dullness caused by exposure to sunlight. It also forms a transparent protective layer on plastic surfaces. This helps keep your vehicle’s exterior looking like new for much longer.",
+      "ar": "تركيبة خاصة تجدّد وتحمي القطع البلاستيكية بسرعة وتعيد لها حيويتها. تزيل فوراً البهتان الناتج عن الشمس وتشكّل طبقة حماية شفافة تحافظ على مظهر السيارة الخارجي كالجديد لفترة أطول.",
+      "ru": "Специальная формула быстро восстанавливает и защищает пластиковые детали, возвращая им утраченную со временем яркость. Мгновенно устраняет выцветание и тусклость от солнца и образует прозрачный защитный слой, надолго сохраняя внешний вид автомобиля как новый."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "torpido-plastik-tampon-yenileyici-1",
+        "ad": "TORPİDO & PLASTİK TAMPON YENİLEYİCİ SPREY",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "torpido-plastik-tampon-yenileyici-2",
+        "ad": "TORPİDO & PLASTİK TAMPON YENİLEYİCİ LİKİT",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/torpido-plastik-tampon-yenileyici.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 19,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "arac-ici-ve-klima-koku-giderici": {
+    "id": "arac-ici-ve-klima-koku-giderici",
+    "slug": "arac-ici-ve-klima-koku-giderici",
+    "kategori": "oto-kozmetik",
+    "sira": 26,
+    "aktif": true,
+    "ad": {
+      "tr": "Araç İçi ve Klima Koku Giderici",
+      "en": "Vehicle and Air Condition Deodorizer",
+      "ar": "مزيل روائح المقصورة والمكيّف",
+      "ru": "Дезодорант для салона и кондиционера"
+    },
+    "aciklama": {
+      "tr": "Taşıt aracı klima sistemlerinde ve taşıt araçlarının iç bölümlerinde kullanılmak üzere tasarlanmış hızlı hijyenik dezenfeksiyon ve temizlik ürünüdür. Bakterilerin, mantarların ve mikropların neden olduğu kokuları giderir. Alerjik reaksiyonları önler ve hoş bir koku bırakır.",
+      "en": "It is a fast hygienic, disinfection and cleaning product designed for use in vehicle air conditioning systems and interior parts of vehicles. It removes odors caused by bacteria, fungi and germs. It prevents allergic reactions and leaves a pleasant scent.",
+      "ar": "منتج سريع للتعقيم والتطهير والتنظيف لأنظمة تكييف السيارات وأجزاء المقصورة. يزيل الروائح الناتجة عن البكتيريا والفطريات والجراثيم، ويقلّل الحساسية ويترك رائحة طيبة.",
+      "ru": "Быстродействующее гигиеническое, дезинфицирующее и очищающее средство для систем кондиционирования и салона автомобиля. Устраняет запахи, вызванные бактериями, грибками и микробами, предотвращает аллергические реакции и оставляет приятный аромат."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "arac-ici-ve-klima-koku-giderici-1",
+        "ad": "ARAÇ İÇİ ve KLİMA KOKU GİDERİCİ - ITALIANO",
+        "olcu": "150 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "arac-ici-ve-klima-koku-giderici-2",
+        "ad": "ARAÇ İÇİ ve KLİMA KOKU GİDERİCİ - VERNAL",
+        "olcu": "150 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "arac-ici-ve-klima-koku-giderici-3",
+        "ad": "ARAÇ İÇİ ve KLİMA KOKU GİDERİCİ - MIDNIGHT",
+        "olcu": "150 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/arac-ici-ve-klima-koku-giderici.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 19,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "oto-yikama-sampuani": {
+    "id": "oto-yikama-sampuani",
+    "slug": "oto-yikama-sampuani",
+    "kategori": "oto-kozmetik",
+    "sira": 27,
+    "aktif": true,
+    "ad": {
+      "tr": "Oto Yıkama Şampuanı",
+      "en": "Brushless Car Wash Shampoo",
+      "ar": "شامبو غسيل السيارات بدون فرشاة",
+      "ru": "Шампунь для бесконтактной мойки"
+    },
+    "aciklama": {
+      "tr": "Aracınızı fırça kullanmaya gerek kalmadan tertemiz yapan özel bileşenlerden oluşur. Güçlü aktif maddeleri en inatçı kirlere bile derinlemesine nüfuz eder. Fırça veya sünger sürtme ihtiyacını ortadan kaldırdığı için boyayı kılcal çiziklere karşı korur; sudan ve zamandan tasarruf sağlar.",
+      "en": "Made of special ingredients that clean your vehicle thoroughly without the need for a brush. Its powerful active substances penetrate deeply into even the most stubborn dirt. As it eliminates brushing or sponge rubbing, it protects the paint from micro-scratches and saves water and time.",
+      "ar": "مكوّنات خاصة تنظّف السيارة بعمق دون الحاجة إلى فرشاة، وتتغلغل في أعند الأوساخ. يحمي الطلاء من الخدوش الدقيقة لعدم الحاجة إلى الفرك، ويوفّر الماء والوقت.",
+      "ru": "Специальные компоненты тщательно очищают автомобиль без щётки. Активные вещества глубоко проникают даже в самые стойкие загрязнения. Исключая трение щёткой или губкой, защищает лак от микроцарапин и экономит воду и время."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "oto-yikama-sampuani-1",
+        "ad": "FIRÇASIZ OTO YIKAMA ŞAMPUANI",
+        "olcu": "20 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/oto-yikama-sampuani.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 20,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Başlıkta 'Fırçasız' yok; tablo ve EN adında var ('FIRÇASIZ OTO YIKAMA ŞAMPUANI' / 'BRUSHLESS')."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "detay-temizleyici": {
+    "id": "detay-temizleyici",
+    "slug": "detay-temizleyici",
+    "kategori": "oto-kozmetik",
+    "sira": 28,
+    "aktif": true,
+    "ad": {
+      "tr": "Detay Temizleyici",
+      "en": "Interior Detail Cleaner",
+      "ar": "منظف التفاصيل الداخلية",
+      "ru": "Очиститель для детейлинга салона"
+    },
+    "aciklama": {
+      "tr": "Araç içindeki koltuk, kumaş, deri döşeme ve halı gibi tüm yüzeylerde derinlemesine hijyen sağlayan profesyonel bir üründür. Tavan, pandizot ve plastik yüzeylerdeki ağır lekelerde dahi etkilidir. Kostik içermez, yüzeylerin dokusuna ve rengine zarar vermez.",
+      "en": "A professional product that provides deep hygiene on all interior surfaces such as seats, fabric, leather upholstery and carpets. It is effective even on heavy stains on headliners, door panels and plastic surfaces. Compatible with professional detailing cleaning guns, it contains no caustic and does not harm the texture or colour of surfaces.",
+      "ar": "منتج احترافي لتعقيم عميق لجميع أسطح المقصورة: المقاعد والقماش والجلد والسجاد. فعّال على البقع الثقيلة في السقف وألواح الأبواب والبلاستيك. متوافق مع مسدسات التنظيف الاحترافية، خالٍ من المواد الكاوية ولا يضر بالملمس أو اللون.",
+      "ru": "Профессиональное средство для глубокой гигиены всех поверхностей салона: сидений, ткани, кожаной обивки и ковров. Эффективно даже на сильных пятнах на потолке, дверных панелях и пластике. Совместимо с профессиональными пистолетами для химчистки, не содержит каустика и не повреждает фактуру и цвет поверхностей."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "detay-temizleyici-1",
+        "ad": "DETAY TEMİZLEYİCİ",
+        "olcu": "5 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/detay-temizleyici.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 20,
+    "kontrolGerekli": true,
+    "notlar": [
+      "EN açıklamada 'profesyonel detay temizleme tabancalarıyla uyumlu' cümlesi var, TR'de yok."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "motor-ve-jant-temizleyici": {
+    "id": "motor-ve-jant-temizleyici",
+    "slug": "motor-ve-jant-temizleyici",
+    "kategori": "oto-kozmetik",
+    "sira": 29,
+    "aktif": true,
+    "ad": {
+      "tr": "Motor ve Jant Temizleyici",
+      "en": "Engine and Wheel Cleaner",
+      "ar": "منظف المحرك والجنوط",
+      "ru": "Очиститель двигателя и дисков"
+    },
+    "aciklama": {
+      "tr": "Aracınızın motor ve jant kısımlarında hızlı ve kolay temizlik sağlamak için tasarlanmıştır. Güvenli ve etkili formülü en zorlu kir, yağ ve birikintileri saniyeler içinde temizler; jant ve motora ilk günkü parlaklığını kazandırır. Yanıcı veya parlayıcı kimyasal içermez, her türlü jantta güvenle kullanılır.",
+      "en": "Designed for fast and easy cleaning of the engine and wheels of your vehicle. Its safe and effective formula removes the toughest dirt, oil and deposits in seconds and restores the original shine of wheels and engine. It contains no flammable chemicals and can be safely used on all types of wheels.",
+      "ar": "لتنظيف المحرك والجنوط بسرعة وسهولة. تركيبة آمنة وفعّالة تزيل أصعب الأوساخ والزيوت والرواسب في ثوانٍ وتعيد اللمعان الأصلي. خالٍ من المواد القابلة للاشتعال وآمن لجميع أنواع الجنوط.",
+      "ru": "Для быстрой и лёгкой очистки двигателя и колёсных дисков. Безопасная и эффективная формула за секунды удаляет сильные загрязнения, масло и отложения и возвращает исходный блеск. Не содержит горючих веществ, безопасен для всех типов дисков."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "motor-ve-jant-temizleyici-1",
+        "ad": "MOTOR VE JANT TEMİZLEYİCİ",
+        "olcu": "5 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/motor-ve-jant-temizleyici.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 21,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "torpido-parlatici-temizleme-sprey": {
+    "id": "torpido-parlatici-temizleme-sprey",
+    "slug": "torpido-parlatici-temizleme-sprey",
+    "kategori": "oto-kozmetik",
+    "sira": 30,
+    "aktif": true,
+    "ad": {
+      "tr": "Torpido Parlatıcı & Temizleme Sprey",
+      "en": "Dashboard Cleaner & Polish Spray",
+      "ar": "بخاخ تنظيف وتلميع التابلوه",
+      "ru": "Очиститель-полироль для торпедо"
+    },
+    "aciklama": {
+      "tr": "Araç içindeki plastik ve lastik aksamların bakımı için özel olarak geliştirilmiştir. Kokpitte biriken toz ve kirleri etkili şekilde temizler, düzenli kullanımda yüzeylere göz alıcı bir parlaklık kazandırır. Böylece aracınızın iç mekânı her zaman ilk günkü gibi temiz ve bakımlı görünür.",
+      "en": "Specially developed for the care of plastic and rubber parts inside the vehicle. It effectively cleans dust and dirt accumulated in the cockpit and, with regular use, gives surfaces an attractive shine. Your vehicle interior always looks as clean and well-kept as on the first day.",
+      "ar": "مطوّر للعناية بالقطع البلاستيكية والمطاطية داخل السيارة. ينظّف الغبار والأوساخ ويمنح الأسطح لمعاناً جذاباً مع الاستخدام المنتظم، لتبدو المقصورة نظيفة كأول يوم.",
+      "ru": "Разработан для ухода за пластиковыми и резиновыми деталями салона. Эффективно удаляет пыль и грязь в кабине и при регулярном применении придаёт поверхностям привлекательный блеск. Салон всегда выглядит чистым и ухоженным, как в первый день."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "torpido-parlatici-temizleme-sprey-1",
+        "ad": "TORPİDO TEMİZLEME & PARLATICI SPREY",
+        "olcu": "500 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "torpido-parlatici-temizleme-sprey-2",
+        "ad": "TORPİDO TEMİZLEME & PARLATICI SIVI",
+        "olcu": "30 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/torpido-parlatici-temizleme-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 21,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Başlık 'Torpido Parlatıcı & Temizleme', tablo 'TORPİDO TEMİZLEME & PARLATICI' (kelime sırası farklı)."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "lastik-parlatici": {
+    "id": "lastik-parlatici",
+    "slug": "lastik-parlatici",
+    "kategori": "oto-kozmetik",
+    "sira": 31,
+    "aktif": true,
+    "ad": {
+      "tr": "Lastik Parlatıcı",
+      "en": "Tyre Shine",
+      "ar": "ملمّع الإطارات",
+      "ru": "Чернитель шин"
+    },
+    "aciklama": {
+      "tr": "Araç lastiklerine ve tüm siyah kauçuk yüzeylere ilk günkü gibi derin bir siyahlık kazandırmak için üretilmiştir. Lastiklerin yanı sıra tampon ve siyah plastik panellerde de mükemmel sonuç verir. Araç yıkamadan sonra kullanıldığında performansı en üst seviyeye çıkar; motor bölmesindeki plastik parçalarda da güvenle kullanılır.",
+      "en": "Produced to give tyres and all black rubber surfaces a deep, like-new black look. Besides tyres, it gives excellent results on bumpers and black plastic panels. Its performance is at its best when used after washing the vehicle, and it can also be used safely on plastic parts in the engine bay.",
+      "ar": "يمنح الإطارات وجميع الأسطح المطاطية السوداء لوناً أسود عميقاً كالجديد. نتائج ممتازة على الصدامات والألواح البلاستيكية السوداء. أفضل أداء بعد غسل السيارة، وآمن على القطع البلاستيكية في حجرة المحرك.",
+      "ru": "Придаёт шинам и всем чёрным резиновым поверхностям глубокий чёрный вид, как у новых. Отлично подходит также для бамперов и чёрных пластиковых панелей. Лучший результат — после мойки; безопасен и для пластиковых деталей моторного отсека."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "lastik-parlatici-1",
+        "ad": "LASTİK PARLATICI",
+        "olcu": "5 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/lastik-parlatici.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 22,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "radyator-sizinti-onleyici": {
+    "id": "radyator-sizinti-onleyici",
+    "slug": "radyator-sizinti-onleyici",
+    "kategori": "katki",
+    "sira": 32,
+    "aktif": true,
+    "ad": {
+      "tr": "Radyatör Sızıntı Önleyici",
+      "en": "Radiator Stop-Leak",
+      "ar": "مانع تسرّب الرديتر",
+      "ru": "Герметик радиатора"
+    },
+    "aciklama": {
+      "tr": "Üretim materyali ne olursa olsun her türlü soğutma radyatöründe güvenle kullanılır. Korozyon önleyici özelliği ile ekstra koruma sağlar. Su soğutma sistemine sahip içten yanmalı tüm motorların delik veya çatlamış soğutma ve iç mekan ısıtma radyatörlerinde sızıntı önleyici olarak kullanılır.",
+      "en": "Whatever the production material is, this product can be used safely in all types of cooling radiator. Provides extra protection with anti-corrosion properties. It is used as a leak proofing agent in the perforated or cracked cooling and interior heating radiators of all internal combustion engines with water-cooling system.",
+      "ar": "يُستخدم بأمان في جميع أنواع مشعات التبريد مهما كانت مادتها، ويوفّر حماية إضافية ضد التآكل. يسدّ التسرّب في المشعات المثقوبة أو المتشققة لأنظمة التبريد والتدفئة في جميع محركات الاحتراق المبرّدة بالماء.",
+      "ru": "Безопасно применяется во всех типах радиаторов охлаждения независимо от материала. Обеспечивает дополнительную антикоррозионную защиту. Используется для устранения течей в пробитых или треснувших радиаторах охлаждения и отопителя всех ДВС с жидкостным охлаждением."
+    },
+    "digerAdlar": [
+      "Radyatör Çatlak Giderici"
+    ],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "radyator-sizinti-onleyici-1",
+        "ad": "RADYATÖR ÇATLAK GİDERİCİ",
+        "olcu": "300 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/radyator-sizinti-onleyici.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 24,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "radyator-temizleyici": {
+    "id": "radyator-temizleyici",
+    "slug": "radyator-temizleyici",
+    "kategori": "katki",
+    "sira": 33,
+    "aktif": true,
+    "ad": {
+      "tr": "Radyatör Temizleyici",
+      "en": "Radiator Cleaning",
+      "ar": "منظف الرديتر",
+      "ru": "Очиститель радиатора"
+    },
+    "aciklama": {
+      "tr": "Diğer muadillerinin aksine asit içermediği için, aracınızdaki kauçuk hortum veya alüminyum parçalara zarar vermez. Yağı ve kiri çözerek temizler.",
+      "en": "It does not contain acid unlike other products in the market. Does not damage the rubber hose or aluminum parts in your vehicle. Cleans oil and dirt by dissolving.",
+      "ar": "خلافاً لكثير من المنتجات في السوق لا يحتوي على أحماض. لا يضر بالخراطيم المطاطية أو قطع الألمنيوم، وينظّف الزيوت والأوساخ بإذابتها.",
+      "ru": "В отличие от многих средств на рынке не содержит кислоты. Не повреждает резиновые шланги и алюминиевые детали. Очищает систему, растворяя масло и загрязнения."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "radyator-temizleyici-1",
+        "ad": "RADYATÖR TEMİZLEYİCİ",
+        "olcu": "300 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/radyator-temizleyici.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 24,
+    "kontrolGerekli": true,
+    "notlar": [
+      "EN ad 'RADIATOR CLEANING' (ürün adı olarak 'Radiator Cleaner' daha doğal)."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "enjektor-temizleyici-benzin-yakit-katkisi": {
+    "id": "enjektor-temizleyici-benzin-yakit-katkisi",
+    "slug": "enjektor-temizleyici-benzin-yakit-katkisi",
+    "kategori": "katki",
+    "sira": 34,
+    "aktif": true,
+    "ad": {
+      "tr": "Enjektör Temizleyici Benzin Yakıt Katkısı",
+      "en": "Injector Cleaner Gasoline Fuel Additive",
+      "ar": "منظف البخاخات – إضافة للبنزين",
+      "ru": "Очиститель форсунок — присадка в бензин"
+    },
+    "aciklama": {
+      "tr": "Yakıt püskürtme sorunları nedeniyle yüksek yakıt tüketimi durumunda kullanılır. Bakımda koruyucu önlem olarak kullanılabilir. Katalizörlü veya katalizörsüz bütün enjeksiyonlu motorlar içindir. Asitli kondens suyunu nötralize eder. Yakıt sistemini korozyona karşı korur. Enjektör sübabı ve yakıt dağıtıcı çevresindeki ince reçine tortu türündeki kalıntıları yok eder. Enjektör sübaplarının hassas çalışmasına yardımcı olur. Hassas yakıt püskürtme yoluyla yakıt tasarrufu sağlanır. Yakıt deposundan yanma odasına kadar sistemi temizler. Katalizör ve lambda sondasının sorunsuz çalışmasını sağlar.",
+      "en": "It is used in case of high fuel consumption due to fuel injection problems. It can be used as a preventive measure in maintenance. For all injection engines with or without a catalyst. Neutralizes acidic condensate water. Protects the fuel system against corrosion. Removes fine resin sludge-type residues around the injector valve and fuel dispenser. It helps the injector valves to work precisely. Fuel savings are achieved through precise fuel injection. It cleans the system from the fuel tank to the combustion chamber. It ensures that the catalyst and lambda probe work smoothly.",
+      "ar": "يُستخدم عند ارتفاع استهلاك الوقود بسبب مشاكل الحقن، وكإجراء وقائي في الصيانة. لجميع محركات الحقن مع أو بدون محفّز. يعادل الماء الحمضي المتكثّف ويحمي من التآكل ويزيل الرواسب الصمغية حول البخاخات. يضمن حقناً دقيقاً وتوفيراً في الوقود، وينظّف النظام من الخزان حتى غرفة الاحتراق.",
+      "ru": "Применяется при повышенном расходе топлива из-за проблем с впрыском, а также профилактически. Для всех инжекторных двигателей с катализатором и без. Нейтрализует кислотный конденсат, защищает топливную систему от коррозии, удаляет смолистые отложения вокруг форсунок. Обеспечивает точную работу форсунок и экономию топлива, очищает систему от бака до камеры сгорания, поддерживает нормальную работу катализатора и лямбда-зонда."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "enjektor-temizleyici-benzin-yakit-katkisi-1",
+        "ad": "ENJEKTÖR TEMİZLEYİCİ BENZİN YAKIT KATKISI",
+        "olcu": "300 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/enjektor-temizleyici-benzin-yakit-katkisi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 25,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "enjektor-temizleyici-dizel-yakit-katkisi": {
+    "id": "enjektor-temizleyici-dizel-yakit-katkisi",
+    "slug": "enjektor-temizleyici-dizel-yakit-katkisi",
+    "kategori": "katki",
+    "sira": 35,
+    "aktif": true,
+    "ad": {
+      "tr": "Enjektör Temizleyici Dizel Yakıt Katkısı",
+      "en": "Injector Cleaner Diesel Fuel Additive",
+      "ar": "منظف البخاخات – إضافة للديزل",
+      "ru": "Очиститель форсунок — присадка в дизельное топливо"
+    },
+    "aciklama": {
+      "tr": "Bütün dizel motorlarda, özellikle Common Rail ve yüksek basınçlı enjeksiyon sistemlerinde kullanılır. Düşük kükürt oranı içeren yeni sistem mazot karışımları için de uygundur. Yakıt tankından yanma odasına kadar özel koruma sağlar. Hareketli parçaların ömürlerini uzatır ve aşınmalara karşı korur. Tüm iklim koşullarında mazottaki akışkanlığı düzenler. Özellikle enjektör pompası ile enjeksiyon iğneleri arasındaki tortuları çıkarır ve çözer. Sistem içerisinde korozyon ve su oluşumunu önler. Ateşlemeyi ve Cetane sayısını (CaZ) düzenleyerek hidrokarbonları azaltır, egzoz gazındaki emisyonu ayarlar. Tıkanmış mazot kanallarını açarak motorun vurma yapmasını engeller ve sessiz çalışmasını sağlar. Yakıt tankındaki mazotun kalitesini artırır ve yakıt tasarrufu sağlar.",
+      "en": "It is used in all diesel engines, especially in Common Rail and high pressure injection systems. The new system with low sulfur content is also suitable for diesel blends. It provides special protection from the fuel tank to the combustion chamber. It prolongs the life of moving parts and protects them against wear. It regulates the fluidity in diesel in all climatic conditions. In particular, it removes and dissolves the deposits between the injector pump and the injection needles. It prevents corrosion and water formation in the system. By regulating ignition and Cetane number (CaZ), it reduces hydrocarbons, adjusts the emission in the exhaust gas. By opening the clogged diesel channels, it prevents the engine from knocking and ensures silent operation. It improves the quality of the diesel in the fuel tank and saves fuel.",
+      "ar": "لجميع محركات الديزل وخاصة Common Rail وأنظمة الحقن عالية الضغط، ومناسب لمزائج الديزل منخفض الكبريت. يحمي من الخزان حتى غرفة الاحتراق ويطيل عمر الأجزاء المتحركة. يحسّن سيولة الديزل في كل الظروف المناخية، ويذيب الرواسب بين مضخة الحقن والإبر، ويمنع التآكل وتكوّن الماء. ينظّم الاشتعال ورقم السيتان، ويقلّل الانبعاثات والطرق ويوفّر الوقود.",
+      "ru": "Для всех дизельных двигателей, особенно Common Rail и систем высокого давления; подходит для малосернистых смесевых топлив. Защищает систему от бака до камеры сгорания, продлевает срок службы подвижных деталей. Улучшает текучесть топлива в любом климате, растворяет отложения между ТНВД и иглами форсунок, предотвращает коррозию и образование воды. Регулирует воспламенение и цетановое число, снижает выбросы, устраняет стук двигателя и экономит топливо."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "enjektor-temizleyici-dizel-yakit-katkisi-1",
+        "ad": "ENJEKTÖR TEMİZLEYİCİ DİZEL YAKIT KATKISI",
+        "olcu": "300 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/enjektor-temizleyici-dizel-yakit-katkisi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 25,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "partikul-filtre-temizleyici-dizel-yakit-katkisi": {
+    "id": "partikul-filtre-temizleyici-dizel-yakit-katkisi",
+    "slug": "partikul-filtre-temizleyici-dizel-yakit-katkisi",
+    "kategori": "katki",
+    "sira": 36,
+    "aktif": true,
+    "ad": {
+      "tr": "Partikül Filtre Temizleyici Dizel Yakıt Katkısı",
+      "en": "Particle Filter Cleaning Fuel Additive",
+      "ar": "إضافة وقود لتنظيف فلتر الجسيمات (DPF)",
+      "ru": "Присадка для очистки сажевого фильтра (DPF)"
+    },
+    "aciklama": {
+      "tr": "Kirli partikül filtre temizliği için geliştirilmiştir. NOx değerleri, yanma değerlerini normale getirir. Tıkanıktan kaynaklı güç kaybını gidermeye yardımcı olur. Dpf arıza ve problemlerini çözmeye yardımcı olur. Rejenerasyon işlemini normalleştirir. Dpf kendini temizleme (rejenerasyon) işlemi gerçekleştiremeyecek kadar tıkanmış partikül filtrelerini temizlemeye ve temiz kalmasına yardımcı olur.",
+      "en": "Developed for dirty particulate filter cleaning. NOx values normalize combustion values. It helps to eliminate the power loss caused by the blockage. It helps to solve dpf malfunctions and problems. Normalizes the regeneration process. DPF helps to clean and keep clean particulate filters that are too clogged to perform self-cleaning (regeneration).",
+      "ar": "مطوّرة لتنظيف فلاتر الجسيمات المتّسخة. تعيد قيم الاحتراق وNOx إلى طبيعتها، وتساعد على إزالة فقدان القدرة وأعطال DPF، وتنظّم عملية التجديد للفلاتر الشديدة الانسداد.",
+      "ru": "Разработана для очистки загрязнённого сажевого фильтра. Нормализует параметры сгорания и уровень NOx, помогает устранить потерю мощности из-за засорения и неисправности DPF. Нормализует процесс регенерации и помогает очищать фильтры, которые слишком засорены для самоочистки."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "partikul-filtre-temizleyici-dizel-yakit-katkisi-1",
+        "ad": "PARTİKÜL FİLTRE TEMİZLEYİCİ DİZEL YAKIT KATKISI",
+        "olcu": "300 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/partikul-filtre-temizleyici-dizel-yakit-katkisi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 26,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "eter-sprey": {
+    "id": "eter-sprey",
+    "slug": "eter-sprey",
+    "kategori": "katki",
+    "sira": 37,
+    "aktif": true,
+    "ad": {
+      "tr": "Eter Sprey",
+      "en": "Ether Spray",
+      "ar": "بخاخ الإيثر لبدء التشغيل",
+      "ru": "Эфир для быстрого запуска"
+    },
+    "aciklama": {
+      "tr": "Çeşitli nedenlerden ötürü zor çalışan benzin ve dizel motorlarının kolay çalışmalarını sağlayan sprey. Otomobil, kamyon, motorsiklet, benzinli çim biçme makinesi, deniz araçları sıvı yakıtlı motorlarının ilk çalıştırma sıkıntıları için kullanılır.",
+      "en": "Spray that provides easy start for gasoline and diesel engines that have trouble starting for various reasons. It is used for starting problems of cars, trucks, motorcycles, gasoline lawn mowers, marine vehicles' liquid fuel engines.",
+      "ar": "يسهّل تشغيل محركات البنزين والديزل التي تعاني من صعوبة في الإقلاع. يُستخدم للسيارات والشاحنات والدراجات النارية وجزازات العشب ومحركات المراكب.",
+      "ru": "Облегчает запуск бензиновых и дизельных двигателей, которые плохо заводятся по разным причинам. Применяется для легковых и грузовых автомобилей, мотоциклов, бензиновых газонокосилок и двигателей водного транспорта."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "eter-sprey-1",
+        "ad": "ETER SPREY",
+        "olcu": "200 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/eter-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 26,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:31:33.929Z"
+  },
+  "motor-ici-temizleme": {
+    "id": "motor-ici-temizleme",
+    "slug": "motor-ici-temizleme",
+    "kategori": "katki",
+    "sira": 38,
+    "aktif": true,
+    "ad": {
+      "tr": "Motor İçi Temizleme",
+      "en": "Engine Flush",
+      "ar": "منظف المحرك الداخلي",
+      "ru": "Промывка двигателя"
+    },
+    "aciklama": {
+      "tr": "Yağ filtresinin engelleyemediği motor içinde birikmiş karbon, kurum ve kirlerin eski yağ ile motordan atılmasını sağlar. Motorun sağlıklı çalışmasını sağlar. Yeni yağın kirlenmesini engeller. Yeni yağın performansını artırarak, yağ ve motor ömrünü uzatır. Yağ değişimden önce kirli yağa eklenir. Motor rölanti devrinde 10 dakika kadar çalıştırılır. Yağ filtresi ile birlikte yağ değiştirilir.",
+      "en": "It enables the carbon, soot and dirt accumulated in the engine that cannot be prevented by the oil filter to be removed from the engine with the old oil. It ensures that the engine runs healthy. It prevents contamination of new oil. It increases the performance of the new oil and extends the life of the oil and engine. It is added to the dirty oil before the oil change. The engine is run at idle speed for 10 minutes. The oil is changed along with the oil filter.",
+      "ar": "يتيح إخراج الكربون والسخام والأوساخ المتراكمة في المحرك التي لا يحجزها فلتر الزيت مع الزيت القديم. يحافظ على سلامة المحرك ويمنع تلوّث الزيت الجديد ويطيل عمر الزيت والمحرك. يُضاف إلى الزيت القديم قبل التغيير، ويعمل المحرك على السرعة البطيئة 10 دقائق، ثم يُغيَّر الزيت مع الفلتر.",
+      "ru": "Позволяет вывести из двигателя вместе со старым маслом нагар, сажу и грязь, которые не задерживает масляный фильтр. Обеспечивает исправную работу двигателя, предотвращает загрязнение нового масла, повышает его эффективность и продлевает срок службы масла и двигателя. Добавляется в старое масло перед заменой; двигатель работает на холостом ходу 10 минут, затем масло меняется вместе с фильтром."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "motor-ici-temizleme-1",
+        "ad": "MOTOR İÇİ TEMİZLEME",
+        "olcu": "300 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/motor-ici-temizleme.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 27,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "yag-katkisi": {
+    "id": "yag-katkisi",
+    "slug": "yag-katkisi",
+    "kategori": "katki",
+    "sira": 39,
+    "aktif": true,
+    "ad": {
+      "tr": "Yağ Katkısı",
+      "en": "Oil Additive",
+      "ar": "إضافة زيت المحرك",
+      "ru": "Присадка в моторное масло"
+    },
+    "aciklama": {
+      "tr": "Benzinli ve dizel motorlarda aşınma ve sürtünmeyi en aza indirmek için geliştirilmiş üstün performanslı bir motor bakım ürünüdür. Özel formülüyle motorun iç aksamlarını koruma altına alır. Mineral ve yarı sentetik yağlarla tam uyumludur; düzenli kullanımda motor verimliliğini artırır ve mekanik ömrü uzatır.",
+      "en": "A high-performance engine care product developed to minimise wear and friction in petrol and diesel engines. Its special formula protects the internal components of the engine. Fully compatible with mineral and semi-synthetic oils, it increases engine efficiency and extends mechanical life with regular use.",
+      "ar": "منتج عناية عالي الأداء لتقليل التآكل والاحتكاك في محركات البنزين والديزل. يحمي المكوّنات الداخلية للمحرك، ومتوافق تماماً مع الزيوت المعدنية وشبه الاصطناعية، ويرفع الكفاءة ويطيل العمر الميكانيكي مع الاستخدام المنتظم.",
+      "ru": "Высокоэффективное средство для снижения износа и трения в бензиновых и дизельных двигателях. Специальная формула защищает внутренние детали двигателя. Полностью совместима с минеральными и полусинтетическими маслами, при регулярном применении повышает КПД и продлевает механический ресурс."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "yag-katkisi-1",
+        "ad": "YAĞ KATKISI",
+        "olcu": "300 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/yag-katkisi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 27,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "lpg-yakit-katkisi": {
+    "id": "lpg-yakit-katkisi",
+    "slug": "lpg-yakit-katkisi",
+    "kategori": "katki",
+    "sira": 40,
+    "aktif": true,
+    "ad": {
+      "tr": "LPG Yakıt Katkısı",
+      "en": "LPG Fuel Additive",
+      "ar": "إضافة وقود لسيارات الغاز (LPG)",
+      "ru": "Присадка для автомобилей с ГБО (LPG)"
+    },
+    "aciklama": {
+      "tr": "Enjeksiyon sistemli ve ilk çalıştırmada benzin kullanan LPG’li araçlar için formüle edilmiş yüksek performanslı bir bakım ürünüdür. LPG ile çalışan motorların hassas yapısını korur, benzin sisteminin verimliliğini artırır. İlk çalışma anındaki zorlanmaların önüne geçer ve yakıt sistemini derinlemesine temizler.",
+      "en": "A high-performance care product formulated for LPG vehicles with injection systems that run on petrol at start-up. It protects the sensitive structure of LPG engines and increases the efficiency of the petrol system. It prevents strain at start-up and deeply cleans the fuel system.",
+      "ar": "منتج عناية عالي الأداء لسيارات الغاز ذات أنظمة الحقن التي تبدأ التشغيل بالبنزين. يحمي البنية الحساسة لمحركات الغاز ويرفع كفاءة نظام البنزين ويسهّل الإقلاع وينظّف نظام الوقود بعمق.",
+      "ru": "Высокоэффективное средство для инжекторных автомобилей с ГБО, запускающихся на бензине. Защищает чувствительные элементы газовых двигателей, повышает эффективность бензиновой системы, облегчает запуск и глубоко очищает топливную систему."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "lpg-yakit-katkisi-1",
+        "ad": "LPG YAKIT KATKISI",
+        "olcu": "300 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/lpg-yakit-katkisi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 28,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "motor-yag-sizinti-onleyici": {
+    "id": "motor-yag-sizinti-onleyici",
+    "slug": "motor-yag-sizinti-onleyici",
+    "kategori": "katki",
+    "sira": 41,
+    "aktif": true,
+    "ad": {
+      "tr": "Motor Yağ Sızıntı Önleyici",
+      "en": "Engine Oil Stop-Leak",
+      "ar": "مانع تسرّب زيت المحرك",
+      "ru": "Герметик масляной системы двигателя"
+    },
+    "aciklama": {
+      "tr": "Zahmetli parça sökme işlemlerine gerek bırakmayan yüksek performanslı bir onarım katkısıdır. Motoru açmadan yağ sızıntılarını durdurur ve yeni kaçakları önler. Eskiyen motorlarda contaların sertleşmesiyle oluşan sızıntılar için en ekonomik çözümdür; motorun iç temizliğini bozmadan sızdırmazlık sağlar.",
+      "en": "A high-performance repair additive that eliminates the need for laborious disassembly. It stops oil leaks without opening the engine and prevents new leaks. It is the most economical solution for leaks caused by hardened seals in ageing engines and provides sealing without affecting internal engine cleanliness.",
+      "ar": "إضافة إصلاح عالية الأداء تغني عن الفك المرهق. توقف تسرّب الزيت دون فتح المحرك وتمنع تسرّبات جديدة. الحل الأكثر اقتصاداً للتسرّبات الناتجة عن تصلّب الحشوات في المحركات القديمة.",
+      "ru": "Высокоэффективная ремонтная присадка, избавляющая от трудоёмкой разборки. Останавливает течи масла без вскрытия двигателя и предотвращает новые. Самое экономичное решение для течей из-за затвердевших уплотнений в изношенных двигателях; герметизирует, не влияя на чистоту двигателя."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "motor-yag-sizinti-onleyici-1",
+        "ad": "MOTOR YAĞ SIZINTI ÖNLEYİCİ",
+        "olcu": "300 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/motor-yag-sizinti-onleyici.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 28,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "sivi-gres-sprey": {
+    "id": "sivi-gres-sprey",
+    "slug": "sivi-gres-sprey",
+    "kategori": "yaglayici",
+    "sira": 42,
+    "aktif": true,
+    "ad": {
+      "tr": "Sıvı Gres Sprey",
+      "en": "Liquid Grease Spray",
+      "ar": "بخاخ الشحم السائل",
+      "ru": "Жидкая консистентная смазка (спрей)"
+    },
+    "aciklama": {
+      "tr": "Çok amaçlı yağlama spreyidir. Bileşiminde hızlı penetre olan ve yüzeyde tutunan özel yağ ve katkıları mevcuttur. Endüstriyel bir çok alanda, ayrıca evde ve işyerlerinde yağlama gerektiren tüm yüzeylerde güvenle kullanılır.",
+      "en": "General purposed, lubricant spray with fast infusion, high holding on the surfaces. Widely used in industrial areas as a general lubricant as well as at homes where lubrication needed.",
+      "ar": "مادة تشحيم متعددة الأغراض سريعة التغلغل وعالية الالتصاق بالأسطح. تُستخدم على نطاق واسع في الصناعة وفي المنازل حيث يلزم التشحيم.",
+      "ru": "Универсальная смазка с быстрым проникновением и высокой адгезией к поверхностям. Широко применяется в промышленности как общая смазка, а также в быту."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "sivi-gres-sprey-1",
+        "ad": "SIVI GRES SPREY",
+        "olcu": "200 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "sivi-gres-sprey-2",
+        "ad": "SIVI GRES SPREY",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "sivi-gres-sprey-3",
+        "ad": "SIVI GRES",
+        "olcu": "5 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/sivi-gres-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 30,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "silikon-sprey": {
+    "id": "silikon-sprey",
+    "slug": "silikon-sprey",
+    "kategori": "yaglayici",
+    "sira": 43,
+    "aktif": true,
+    "ad": {
+      "tr": "Silikon Sprey",
+      "en": "Silicone Spray",
+      "ar": "بخاخ السيليكون",
+      "ru": "Силиконовая смазка"
+    },
+    "aciklama": {
+      "tr": "Silikon bazlı yağlayıcı sprey. Araç kapı fitilleri, kapı menteşeleri, ambar kapakları, tekstil makinaları (dikiş iğneleri dahil), konveyörlerde, motor yataklarında ve bunun gibi Silikon kullanmaya uygun tüm yüzeylerde kullanılır.",
+      "en": "Silicone lubricating spray. Can be used for car door plastics, door hinges, hull doors, belt conveyors, motor bearings and other surfaces where silicone is needed.",
+      "ar": "بخاخ تشحيم بالسيليكون لبلاستيك أبواب السيارات والمفصلات والسيور الناقلة ومحامل المحركات وغيرها من الأسطح التي تحتاج إلى السيليكون.",
+      "ru": "Силиконовый смазочный спрей. Подходит для пластиковых деталей дверей автомобиля, дверных петель, ленточных конвейеров, подшипников двигателей и других поверхностей, где нужен силикон."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "silikon-sprey-1",
+        "ad": "SİLİKON SPREY",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "silikon-sprey-2",
+        "ad": "SİLİKON",
+        "olcu": "5 LT",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/silikon-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 30,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "zincir-yaglayici": {
+    "id": "zincir-yaglayici",
+    "slug": "zincir-yaglayici",
+    "kategori": "yaglayici",
+    "sira": 44,
+    "aktif": true,
+    "ad": {
+      "tr": "Zincir Yağlayıcı",
+      "en": "Chain Lubricant",
+      "ar": "مشحّم السلاسل",
+      "ru": "Смазка для цепей"
+    },
+    "aciklama": {
+      "tr": "Soğuk ve sıcağa dayanıklı, ağır dinamik yüklerde çalışabilen yüksek vasıflı gres yağlayıcıdır. Zincirli ve sürgülü mekanizmalarda kullanılır. Çalışan makinalarda da kullanılabilir. İyi sürtünme özelliğine sahiptir. Ayrıca tel ve halatlı(asansörler gibi) konstrüksiyonlarda yağlamanın yanı sıra, koruyucu etki yapar. Motorsikletlerde kullanılan zincirler için de uygundur. Zincirler, zincir dişlileri, kapı menteşeleri, raylar, bilyalı yataklar, segmanlar O ve X ringler, tel halatlar ve her çeşit dinamik mafsalların içten ve dıştan yağlanmasında uzun zaman tesirlidir. -40 C ile +200 C arasında çalışabilir. Damlama yapmaz, yüzeylere tutunma özelliği yüksektir. Korozyonu engeller, nem ve suyu itici özelliği vardır.",
+      "en": "It is a high quality grease lubricant that is resistant to cold and heat and can work under heavy dynamic loads. It is used in chain and sliding mechanisms. It can also be used on running machines. It has good friction properties. It also has a protective effect in addition to lubricating wire and rope constructions (such as elevators). It is also suitable for chains used on motorcycles. It is effective for a long time in the internal and external lubrication of chains, sprockets, door hinges, rails, ball bearings, rings, O and X rings, wire ropes and all kinds of dynamic joints. It can operate between -40 C and +200 C. It does not drip and has high adhesion to surfaces. It prevents corrosion and repels moisture and water.",
+      "ar": "شحم عالي الجودة مقاوم للبرودة والحرارة ويعمل تحت أحمال ديناميكية عالية. للسلاسل والآليات المنزلقة وأجهزة الجري والحبال والكابلات (مثل المصاعد) وسلاسل الدراجات النارية. يدوم طويلاً على التروس والمفصلات والقضبان والمحامل وحلقات O وX. يعمل بين ‎-40‎ و‎+200‎ درجة مئوية، لا يقطر، يلتصق بقوة ويحمي من التآكل ويطرد الماء.",
+      "ru": "Высококачественная консистентная смазка, устойчивая к холоду и жаре и работающая при высоких динамических нагрузках. Для цепей и скользящих механизмов, тренажёров, тросов и канатов (например, лифтов), мотоциклетных цепей. Надолго смазывает цепи, звёздочки, петли, направляющие, подшипники, O- и X-кольца и подвижные соединения. Рабочий диапазон от −40 °C до +200 °C. Не стекает, отлично держится, защищает от коррозии и отталкивает воду."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "zincir-yaglayici-1",
+        "ad": "ZİNCİR YAĞLAYICI",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/zincir-yaglayici.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 31,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "2k-mdf-kit-aktivator": {
+    "id": "2k-mdf-kit-aktivator",
+    "slug": "2k-mdf-kit-aktivator",
+    "kategori": "insaat",
+    "sira": 45,
+    "aktif": true,
+    "ad": {
+      "tr": "2K Mdf Kit Aktivatör",
+      "en": "2K Cyanoacrylate Activator",
+      "ar": "لاصق سيانو أكريلات ثنائي المكوّن مع منشّط",
+      "ru": "2K цианоакрилатный клей с активатором"
+    },
+    "aciklama": {
+      "tr": "İki komponentli hızlı yapıştırıcıdır. Aktivatör, yapıştırıcının yüzey tarafından emilmesini engelleyerek yapışma gücünü artırır ve yapışmayı hızlandırır. Ahşap profillerin yapıştırılmasında, MDF, kauçuk, sunta, plastik ve lastik yapıştırılmasında, ahşap parçaların onarımı ve sabitlenmesinde kullanılır.",
+      "en": "Two component rapid glue. Activator increases sticking strength by preventing the glue from being absorbed by the surface. It is used for gluing wooden profiles, MDF, rubber, chip wood, plastic and rubber, repairing and fixing of wooden parts.",
+      "ar": "لاصق سريع ثنائي المكوّن. يزيد المنشّط قوة الالتصاق بمنع امتصاص السطح للغراء. للصق البروفيلات الخشبية وألواح MDF والخشب الحبيبي والمطاط والبلاستيك وإصلاح القطع الخشبية وتثبيتها.",
+      "ru": "Двухкомпонентный быстрый клей. Активатор повышает прочность склеивания, не давая клею впитываться в поверхность. Для склеивания деревянных профилей, МДФ, ДСП, резины и пластика, ремонта и фиксации деревянных деталей."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "2k-mdf-kit-aktivator-1",
+        "ad": "2K MDF KİT AKTİVATÖR",
+        "olcu": "200 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "2k-mdf-kit-aktivator-2",
+        "ad": "2K MDF KİT AKTİVATÖR",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/2k-mdf-kit-aktivator.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 33,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Ad 'Aktivatör' ama açıklama 'iki komponentli hızlı yapıştırıcıdır' diye başlıyor; görselde yapıştırıcı şişesi + aktivatör sprey birlikte. Kit içeriği net değil."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "poliuretan-kopuk": {
+    "id": "poliuretan-kopuk",
+    "slug": "poliuretan-kopuk",
+    "kategori": "insaat",
+    "sira": 46,
+    "aktif": true,
+    "ad": {
+      "tr": "Poliüretan Köpük",
+      "en": "Polyurethane Foam",
+      "ar": "فوم البولي يوريثان",
+      "ru": "Монтажная пена"
+    },
+    "aciklama": {
+      "tr": "İnşaat ve montaj işlerinde sızdırmazlık, dolgu ve yalıtım sağlamak için tasarlanmış profesyonel bir üründür. Kapı ve pencere kasalarının sabitlenmesinde ve boşlukların doldurulmasında etkilidir. Su borularının ısıl yalıtımında ve küvetlerin zemine oturtulmasında da güvenle kullanılır.",
+      "en": "A professional product designed for sealing, filling and insulation in construction and installation work. It is effective for fixing door and window frames and filling gaps. It can also be used safely for thermal insulation of water pipes and for seating bathtubs.",
+      "ar": "منتج احترافي للعزل والتعبئة والإحكام في أعمال البناء والتركيب. فعّال في تثبيت إطارات الأبواب والنوافذ وملء الفراغات، ويُستخدم بأمان للعزل الحراري لأنابيب المياه وتثبيت أحواض الاستحمام.",
+      "ru": "Профессиональное средство для герметизации, заполнения и изоляции при строительных и монтажных работах. Эффективна для фиксации дверных и оконных коробок и заполнения пустот. Подходит для теплоизоляции водопроводных труб и установки ванн."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "poliuretan-kopuk-1",
+        "ad": "POLİÜRETAN KÖPÜK",
+        "olcu": "600 GR",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/poliuretan-kopuk.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 33,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "universal-silikon": {
+    "id": "universal-silikon",
+    "slug": "universal-silikon",
+    "kategori": "insaat",
+    "sira": 47,
+    "aktif": true,
+    "ad": {
+      "tr": "Üniversal Silikon",
+      "en": "Universal Silicone",
+      "ar": "سيليكون عام الاستخدام",
+      "ru": "Универсальный силикон"
+    },
+    "aciklama": {
+      "tr": "Genel yalıtım, montaj ve doldurma işlerinde kullanılan profesyonel bir dolgu malzemesidir. Asetoksi bazlı ve esnek yapısı sayesinde pek çok alanda güvenle tercih edilir. Ev içi tamirattan endüstriyel montaja kadar geniş kullanım alanına sahiptir; hızlı kuruma özelliğiyle zaman kazandırır.",
+      "en": "A professional sealant used for general insulation, installation and filling work. Thanks to its acetoxy-based, flexible structure, it is reliably used in many areas. It has a wide range of uses, from household repairs to industrial assembly, and saves time with its fast-curing property.",
+      "ar": "مانع تسرّب احترافي لأعمال العزل والتركيب والتعبئة العامة. بفضل تركيبته المرنة القائمة على الأسيتوكسي يُستخدم بثقة في مجالات عديدة من الإصلاحات المنزلية إلى التجميع الصناعي، ويوفّر الوقت بسرعة تصلّبه.",
+      "ru": "Профессиональный герметик для общих изоляционных, монтажных и заполняющих работ. Благодаря эластичной ацетатной основе надёжно применяется во многих областях — от бытового ремонта до промышленной сборки; быстро отверждается и экономит время."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "universal-silikon-1",
+        "ad": "ÜNİVERSAL SİLİKON",
+        "olcu": "280 GR",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/universal-silikon.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 34,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "poliuretan-mastik": {
+    "id": "poliuretan-mastik",
+    "slug": "poliuretan-mastik",
+    "kategori": "insaat",
+    "sira": 48,
+    "aktif": true,
+    "ad": {
+      "tr": "Poliüretan Mastik",
+      "en": "Polyurethane Sealant",
+      "ar": "معجون البولي يوريثان",
+      "ru": "Полиуретановый герметик"
+    },
+    "aciklama": {
+      "tr": "Yapı sektöründe sızdırmazlık ve yapıştırma işlemleri için tasarlanmış poliüretan esaslı, tek bileşenli bir dolgu malzemesidir. İnşaat projelerinde güvenilir yalıtım sağlar. Uygulaması kolaydır, hava nemi ile kürlenerek dayanıklı ve esnek bir yapıya dönüşür.",
+      "en": "A polyurethane-based, single-component sealant designed for sealing and bonding in the construction sector. It provides reliable insulation in building projects. It is easy to apply and cures with air humidity into a durable and flexible structure.",
+      "ar": "مانع تسرّب أحادي المكوّن على أساس البولي يوريثان للإحكام واللصق في قطاع البناء. يوفّر عزلاً موثوقاً، سهل التطبيق، ويتصلّب برطوبة الهواء مكوّناً طبقة متينة ومرنة.",
+      "ru": "Однокомпонентный полиуретановый герметик для герметизации и склеивания в строительстве. Обеспечивает надёжную изоляцию, легко наносится и отверждается влагой воздуха, образуя прочный эластичный шов."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "poliuretan-mastik-1",
+        "ad": "POLİÜRETAN MASTİK",
+        "olcu": "450 GR",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/poliuretan-mastik.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 34,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "akrilik-sprey-boya": {
+    "id": "akrilik-sprey-boya",
+    "slug": "akrilik-sprey-boya",
+    "kategori": "sprey-boya",
+    "sira": 49,
+    "aktif": true,
+    "ad": {
+      "tr": "Akrilik Sprey Boya",
+      "en": "Acrylic Spray Paint",
+      "ar": "دهان أكريليك بخاخ",
+      "ru": "Акриловая аэрозольная краска"
+    },
+    "aciklama": {
+      "tr": "Akrilik esaslı, hızlı kurumalı, solvent bazlı, koruyucu ve dekoratif sprey boya. İçte ve dışta, ahşap, metal, cam, seramik, plastik, kağıt, karton, beton yapma çiçek vb. gibi yüzeylerde kullanılır. Makinalar, yedek parçalar, çelik eşya, ahşap mobilya, sert plastik, hobi ve el sanatları, motorsiklet/bisiklet/oto vb. gibi alanlarda kullanıma uygundur. Solmaya, zor hava koşullarına ve suya dayanıklıdır. Çizilmeye ve darbeye dirençlidir. Kurşunsuzdur, atmosferi kirletici ve ozon tabakasına zararlı CFC gazları içermez.",
+      "en": "Acrylic based, fast drying, solvent based, protective and decorative spray paint. Inside and outside, wood, metal, glass, ceramic, plastic, paper, cardboard, concrete making flowers etc. used on surfaces such as Machinery, spare parts, steel goods, wooden furniture, hard plastic, hobby and handicrafts, motorcycle/bicycle/auto etc. It is suitable for use in areas such as Resistant to fading, harsh weather conditions and water. It is scratch and impact resistant. It is lead-free, does not contain CFC gases that pollute the atmosphere and are harmful to the ozone layer.",
+      "ar": "دهان أكريليك سريع الجفاف على أساس مذيب للحماية والزينة. للاستخدام الداخلي والخارجي على الخشب والمعادن والزجاج والسيراميك والبلاستيك والورق والكرتون والخرسانة، وللآلات وقطع الغيار والأثاث والهوايات والدراجات والسيارات. مقاوم للبهتان والطقس والماء والخدوش والصدمات. خالٍ من الرصاص ومن غازات CFC الضارة بطبقة الأوزون.",
+      "ru": "Быстросохнущая защитная и декоративная акриловая краска на растворителе. Для внутренних и наружных работ по дереву, металлу, стеклу, керамике, пластику, бумаге, картону и бетону; подходит для оборудования, запчастей, стальных изделий, мебели, хобби и рукоделия, мотоциклов, велосипедов и автомобилей. Устойчива к выцветанию, непогоде и воде, к царапинам и ударам. Без свинца и без фреонов, разрушающих озоновый слой."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "akrilik-sprey-boya-1",
+        "ad": "AKRİLİK SPREY BOYA",
+        "olcu": "200 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      },
+      {
+        "id": "akrilik-sprey-boya-2",
+        "ad": "AKRİLİK SPREY BOYA",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [
+      {
+        "grup": "RAL Renkler",
+        "kod": "9003",
+        "ad": "Parlak Beyaz",
+        "renk": "#f4f4f1"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "9003",
+        "ad": "Mat Beyaz",
+        "renk": "#ecece8"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "9010",
+        "ad": "Parlak Beyaz",
+        "renk": "#f2ede2"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "9010",
+        "ad": "Mat Beyaz",
+        "renk": "#ebe6d9"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "1013",
+        "ad": "İnci Beyaz",
+        "renk": "#e6dbc6"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "1023",
+        "ad": "Trafik Sarısı",
+        "renk": "#f1b604"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "2004",
+        "ad": "Turuncu",
+        "renk": "#e65e13"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "3020",
+        "ad": "Trafik Kırmızı",
+        "renk": "#c1121b"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "3002",
+        "ad": "Karmen Kırmızı",
+        "renk": "#9e2923"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "4003",
+        "ad": "Fuşya Pembe",
+        "renk": "#c65c93"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "4005",
+        "ad": "Mor",
+        "renk": "#77628f"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "6018",
+        "ad": "Fıstık Yeşil",
+        "renk": "#5da73b"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "6016",
+        "ad": "Yeşil",
+        "renk": "#00694b"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "6002",
+        "ad": "Nefti Yeşil",
+        "renk": "#335829"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "5015",
+        "ad": "Gök Mavi",
+        "renk": "#2873b1"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "5017",
+        "ad": "Boncuk Mavi",
+        "renk": "#00608f"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "5002",
+        "ad": "Lacivert",
+        "renk": "#21295c"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "8001",
+        "ad": "Sütlü Kahve",
+        "renk": "#9c662f"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "8017",
+        "ad": "Kahverengi",
+        "renk": "#452f29"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "7001",
+        "ad": "Çakıl Gri",
+        "renk": "#8c959c"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "7035",
+        "ad": "Açık Gri",
+        "renk": "#ccd0cc"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "7032",
+        "ad": "Bej",
+        "renk": "#b9b4a5"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "7015",
+        "ad": "Orta Gri",
+        "renk": "#52575d"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "7016",
+        "ad": "Antrasit Gri",
+        "renk": "#373f44"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "7016",
+        "ad": "Mat Antrasit Gri",
+        "renk": "#40454a"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "9006",
+        "ad": "Gümüş Gri",
+        "renk": "#a2a6a6"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "9005",
+        "ad": "Parlak Siyah",
+        "renk": "#09090c"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": "9005",
+        "ad": "Mat Siyah",
+        "renk": "#232325"
+      },
+      {
+        "grup": "RAL Renkler",
+        "kod": null,
+        "ad": "Parlak Vernik",
+        "renk": null
+      }
+    ],
+    "gorsel": {
+      "ana": "/images/products/akrilik-sprey-boya.webp",
+      "galeri": [
+        {
+          "src": "/images/products/akrilik-sprey-boya-1.webp",
+          "alt": "Akrilik Sprey Boya – beyaz kapak"
+        },
+        {
+          "src": "/images/products/akrilik-sprey-boya-2.webp",
+          "alt": "Akrilik Sprey Boya – mor kapak"
+        },
+        {
+          "src": "/images/products/akrilik-sprey-boya-3.webp",
+          "alt": "Akrilik Sprey Boya – mavi kapak"
+        },
+        {
+          "src": "/images/products/akrilik-sprey-boya-4.webp",
+          "alt": "Akrilik Sprey Boya – kırmızı kapak"
+        },
+        {
+          "src": "/images/products/akrilik-sprey-boya-6.webp",
+          "alt": "Akrilik Sprey Boya – yeşil kapak"
+        },
+        {
+          "src": "/images/products/akrilik-sprey-boya-7.webp",
+          "alt": "Akrilik Sprey Boya – sarı kapak"
+        },
+        {
+          "src": "/images/products/akrilik-sprey-boya-8.webp",
+          "alt": "Akrilik Sprey Boya – turuncu kapak"
+        },
+        {
+          "src": "/images/products/akrilik-sprey-boya-9.webp",
+          "alt": "Akrilik Sprey Boya – gümüş kapak"
+        }
+      ],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 36,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Galeri görselleri farklı kapak renklerinde 8 ambalaj; katalogda hangi görselin hangi RAL koduna ait olduğu belirtilmemiş.",
+      "Renk tablosu (RAL listesi) için 200 ML / 400 ML hangi renklerde var bilgisi yok."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "gazli-kutu": {
+    "id": "gazli-kutu",
+    "slug": "gazli-kutu",
+    "kategori": "sprey-boya",
+    "sira": 50,
+    "aktif": true,
+    "ad": {
+      "tr": "Gazlı Kutu",
+      "en": "Pre-Filled",
+      "ar": "عبوة بخاخ معبّأة بالغاز (للتعبئة بالدهان)",
+      "ru": "Аэрозольный баллон для заправки краской"
+    },
+    "aciklama": {
+      "tr": "Gazlı Kutu, solvent bazlı bir boya ile yeniden doldurulmak üzere üretilmiş ve tasarlanmıştır. Doldurulduktan sonra sprey, sprey boya olarak kullanılabilir ve yeniden doldurulan spreyin özelliği eklenen boyaya bağlıdır. İtici gaz ve spesifik çözücü malzemeler içerir. İstenilen özellikte 100gr konsantre boyanın ilave edilmesi ile nihai ürün elde edilir. Aerosol ve valf sisteminin özelliği sayesinde, boya tabancasının verdiği sonuca benzer bir püskürtme elde edilir.",
+      "en": "Pre-Filled is manufactured and designed to be refilled with a solvent-based paint. Once filled, the spray can be used as a spray paint and the property of the refilled spray depends on the paint added. Contains propellant and specific solvent materials. The final product is obtained by adding 100gr of concentrated dye with the desired properties. Thanks to the feature of the aerosol and valve system, a spray similar to the result of the spray gun is obtained.",
+      "ar": "عبوة تحتوي على غاز دافع ومذيبات خاصة، مصممة لتُعبّأ بدهان على أساس مذيب. بإضافة 100 غ من الصبغة المركّزة المطلوبة يُحصل على دهان بخاخ تعتمد خصائصه على الدهان المضاف. نظام الصمام يعطي نتيجة قريبة من مسدس الرش.",
+      "ru": "Баллон с пропеллентом и специальными растворителями, предназначенный для заправки краской на растворителе. После добавления 100 г концентрированной краски нужного вида получается аэрозольная краска; свойства готового продукта зависят от добавленной краски. Клапанная система обеспечивает результат, близкий к краскопульту."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "gazli-kutu-1",
+        "ad": "GAZLI KUTU",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/gazli-kutu.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 37,
+    "kontrolGerekli": true,
+    "notlar": [
+      "EN ad 'PRE-FILLED'; ambalaj görselinde 'PRE-FILLED CAN'."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "boya-sokucu": {
+    "id": "boya-sokucu",
+    "slug": "boya-sokucu",
+    "kategori": "sprey-boya",
+    "sira": 51,
+    "aktif": true,
+    "ad": {
+      "tr": "Boya Sökücü",
+      "en": "Paint Remover",
+      "ar": "مزيل الدهان",
+      "ru": "Смывка старой краски"
+    },
+    "aciklama": {
+      "tr": "Boyadan arındırılması gereken veya renk değişimi yapılacak yüzeylerde değişim öncesi eski boyayı kolayca çıkartarak pürüzsüzlük elde edilmesini sağlar. Yüzeye zarar vermez, sert kazıma işlemlerinin vereceği zararın önüne geçer. Badana sonrası oluşan boya lekelerini zahmetsizce çıkarmanıza imkan tanır. Metal yüzeylerde de kullanıma uygundur.",
+      "en": "It provides smoothness by easily removing the old paint before the change on the surfaces that need to be cleared of paint or to be changed color. It does not damage the surface, it prevents the damage of hard scraping processes. It allows you to effortlessly remove paint stains after whitewashing. It is also suitable for use on metal surfaces.",
+      "ar": "يزيل الدهان القديم بسهولة قبل إعادة الطلاء أو تغيير اللون دون الإضرار بالسطح، ويغني عن الكشط المرهق. يزيل بقع الدهان بعد التبييض ومناسب أيضاً للأسطح المعدنية.",
+      "ru": "Легко удаляет старую краску перед перекраской или очисткой поверхности. Не повреждает основу и избавляет от трудоёмкого соскабливания. Удаляет пятна краски после побелки; подходит и для металлических поверхностей."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "boya-sokucu-1",
+        "ad": "BOYA SÖKÜCÜ",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/boya-sokucu.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 37,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "inox-sprey": {
+    "id": "inox-sprey",
+    "slug": "inox-sprey",
+    "kategori": "sprey-boya",
+    "sira": 52,
+    "aktif": true,
+    "ad": {
+      "tr": "Inox Sprey",
+      "en": "Inox Spray",
+      "ar": "بخاخ إينوكس (ستانلس)",
+      "ru": "Спрей «Инокс» (нержавеющая сталь)"
+    },
+    "aciklama": {
+      "tr": "Bütün metal ve birçok plastik yüzeylere mükemmel tutunma özelliği vardır. Uygulanacak yüzeyler yağdan arındırılmış olmalıdır. Çizilme ve darbelere dayanıklı sert elastik izolasyon sağlar. İnceltilmiş asit ve bazlara karşı dayanıklıdır. Yüzeye metalik bir parlaklık verir. 60 dakika sonra üzeri boyanabilir. Kuruduktan sonra silme ve sürtünmeye karşı dayanıklı hale gelir.",
+      "en": "It has a perfect adhesion to all metals and many plastic surfaces. The surfaces must be oil free, before the application. It provides a resistant and rigid elastic insulation against scratches and bumps. It is resistant to diluted acids and bases. It gives the surface a metallic shine. It can be painted over after 60 minutes. It is getting wipe-and rubbing resistant after it dries out.",
+      "ar": "التصاق ممتاز بجميع المعادن وكثير من البلاستيك، ويجب إزالة الزيوت عن السطح قبل التطبيق. يشكّل طبقة مرنة صلبة مقاومة للخدوش والصدمات والأحماض والقلويات المخففة، ويمنح لمعاناً معدنياً. يمكن الطلاء فوقه بعد 60 دقيقة.",
+      "ru": "Отличная адгезия ко всем металлам и многим пластикам; поверхность перед нанесением должна быть обезжирена. Создаёт прочное эластичное покрытие, устойчивое к царапинам и ударам, разбавленным кислотам и щелочам. Придаёт металлический блеск. Перекрашивается через 60 минут, после высыхания устойчив к истиранию."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "inox-sprey-1",
+        "ad": "INOX SPREY",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [
+      {
+        "grup": "Özel Amaçlı",
+        "kod": null,
+        "ad": "Inox",
+        "renk": null
+      },
+      {
+        "grup": "Özel Amaçlı",
+        "kod": null,
+        "ad": "Çinko",
+        "renk": "#b9c1c6"
+      }
+    ],
+    "gorsel": {
+      "ana": "/images/products/inox-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 38,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "cinko-sprey": {
+    "id": "cinko-sprey",
+    "slug": "cinko-sprey",
+    "kategori": "sprey-boya",
+    "sira": 53,
+    "aktif": true,
+    "ad": {
+      "tr": "Çinko Sprey",
+      "en": "Zinc Spray",
+      "ar": "بخاخ الزنك",
+      "ru": "Цинковый спрей"
+    },
+    "aciklama": {
+      "tr": "Üstünün kaplanmasını istemediğiniz saf, demir ve çelik yüzeyler içindir. En sert hava koşullarına karşı koruma sağlar. 400°C sıcaklığa kadar dayanır.",
+      "en": "It is applied to surfaces made of pure iron and steel, where you do not want them to be coated. It provides protection against the harshest weather conditions. It is resistant up to a temperature of 400°C.",
+      "ar": "يُطبّق على أسطح الحديد والفولاذ لحمايتها من التآكل. يحمي في أقسى الظروف الجوية ويتحمّل حرارة حتى 400 درجة مئوية.",
+      "ru": "Наносится на поверхности из железа и стали для антикоррозионной защиты. Защищает в самых суровых погодных условиях, термостойкость до 400 °C."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "cinko-sprey-1",
+        "ad": "ÇİNKO SPREY",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [
+      {
+        "grup": "Özel Amaçlı",
+        "kod": null,
+        "ad": "Inox",
+        "renk": null
+      },
+      {
+        "grup": "Özel Amaçlı",
+        "kod": null,
+        "ad": "Çinko",
+        "renk": "#b9c1c6"
+      }
+    ],
+    "gorsel": {
+      "ana": "/images/products/cinko-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 38,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "jant-boyasi-ral-9006": {
+    "id": "jant-boyasi-ral-9006",
+    "slug": "jant-boyasi-ral-9006",
+    "kategori": "sprey-boya",
+    "sira": 54,
+    "aktif": true,
+    "ad": {
+      "tr": "Jant Boyası RAL-9006",
+      "en": "Wheel Paint RAL-9006",
+      "ar": "دهان الجنوط RAL 9006",
+      "ru": "Краска для дисков RAL 9006"
+    },
+    "aciklama": {
+      "tr": "Arabaların jant ve diğer parçalarında kullanılır. Hızlı kurur, hava koşullarına dayanıklıdır ve mükemmel bir yapışma özelliğine sahiptir. Üzerine vernik uygulanabilir. Boya içerisindeki partiküller sayesinde güzel bir görünüm verir.",
+      "en": "It is used for wheel rims and other components of cars. It dries quickly and has perfect adhesion. It is weather-resistant. Varnish can be applied on it. A pretty look will be obtained thanks to the particles existing in the paint.",
+      "ar": "للجنوط وقطع السيارة الأخرى. سريع الجفاف ممتاز الالتصاق مقاوم للطقس، ويمكن تطبيق الورنيش فوقه. الجزيئات المعدنية فيه تمنح مظهراً جميلاً.",
+      "ru": "Для колёсных дисков и других деталей автомобиля. Быстро сохнет, отлично держится, устойчива к погодным условиям; можно покрывать лаком. Металлические частицы в составе придают красивый вид."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "jant-boyasi-ral-9006-1",
+        "ad": "JANT BOYASI RAL-9006",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/jant-boyasi-ral-9006.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 39,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "tampon-boyasi-ral-9005": {
+    "id": "tampon-boyasi-ral-9005",
+    "slug": "tampon-boyasi-ral-9005",
+    "kategori": "sprey-boya",
+    "sira": 55,
+    "aktif": true,
+    "ad": {
+      "tr": "Tampon Boyası RAL-9005",
+      "en": "Bumper Paint RAL-9005",
+      "ar": "دهان الصدامات RAL 9005",
+      "ru": "Краска для бамперов RAL 9005"
+    },
+    "aciklama": {
+      "tr": "İyi yayılan ve tutunan, hızlı kuruyan,kolay uygulanan, çok amaçlı kullanılabilen, kapatıcılığı yüksek, mükemmel dayanıklı sprey boyadır. Metal, PVC, beyaz eşya, mobilya, sobalar, oto tampon, jant, bisiklet vb. alanlar ile hobi amaçlı bir çok yerde uygulanabilir.",
+      "en": "It is an excellent long-lasting paint, which spreads and adheres fine, dries quickly. It is easy to apply and can be used for multiple purposes. Its coverage is high. It can be applied to many surfaces such as metals, PVC, household appliances, furnishings, stoves, car bumpers, wheel rims, bicycles etc. and it can also be used for hobby-oriented purposes.",
+      "ar": "دهان طويل الأمد ينتشر ويلتصق جيداً ويجف بسرعة. سهل التطبيق متعدد الاستخدامات عالي التغطية، للمعادن وPVC والأجهزة المنزلية والأثاث والمدافئ والصدامات والجنوط والدراجات والهوايات.",
+      "ru": "Долговечная краска, хорошо распределяется и держится, быстро сохнет. Легко наносится, универсальна, обладает высокой укрывистостью. Для металла, ПВХ, бытовой техники, мебели, печей, бамперов, дисков, велосипедов и хобби-проектов."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "tampon-boyasi-ral-9005-1",
+        "ad": "TAMPON BOYASI RAL-9005",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/tampon-boyasi-ral-9005.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 39,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "krom-sprey": {
+    "id": "krom-sprey",
+    "slug": "krom-sprey",
+    "kategori": "sprey-boya",
+    "sira": 56,
+    "aktif": true,
+    "ad": {
+      "tr": "Krom Sprey",
+      "en": "Chrome Spray",
+      "ar": "بخاخ الكروم",
+      "ru": "Хромовая краска (спрей)"
+    },
+    "aciklama": {
+      "tr": "İyi yayılan ve tutunan, hızlı kuruyan, kolay uygulanan, çok amaçlı kullanılabilen, kapatıcılığı yüksek, mükemmel dayanıklı sprey boyadır. Metal, PVC, beyaz eşya, mobilya, sobalar, oto tampon, jant, bisiklet vb. alanlar ile hobi amaçlı bir çok yerde uygulanabilir.",
+      "en": "It is an excellent long-lasting spray paint, which spreads out and adheres well and dries quickly. It is easy to apply and can be used for multiple purposes. Its coverage is high. It can be applied to many objects such as metals, PVC, household appliances, furnishings, stoves, car bumpers, wheel rims, bicycles etc. and it can also be used for hobby-oriented purposes.",
+      "ar": "دهان بخاخ طويل الأمد ينتشر ويلتصق جيداً ويجف بسرعة. سهل التطبيق متعدد الاستخدامات عالي التغطية، للمعادن وPVC والأجهزة المنزلية والأثاث والمدافئ والصدامات والجنوط والدراجات والهوايات.",
+      "ru": "Долговечная аэрозольная краска, хорошо распределяется и держится, быстро сохнет. Легко наносится, универсальна, обладает высокой укрывистостью. Для металла, ПВХ, бытовой техники, мебели, печей, бамперов, дисков, велосипедов и хобби-проектов."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "krom-sprey-1",
+        "ad": "KROM SPREY",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/krom-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 40,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "isiya-dayanikli-boya": {
+    "id": "isiya-dayanikli-boya",
+    "slug": "isiya-dayanikli-boya",
+    "kategori": "sprey-boya",
+    "sira": 57,
+    "aktif": true,
+    "ad": {
+      "tr": "Isıya Dayanıklı Boya",
+      "en": "Heat Resistant",
+      "ar": "دهان مقاوم للحرارة",
+      "ru": "Термостойкая краска"
+    },
+    "aciklama": {
+      "tr": "Isıya Dayanıklı Sprey Boya, yüksek sıcaklıklara maruz kalan yüzeyleri korumak ve yenilemek için özel olarak formüle edilmiş silikon bazlı bir boyadır. Bu profesyonel ürün; makine gövdeleri, egzoz sistemleri, soba boruları ve barbeküler gibi aşırı ısınan materyallerde güvenle kullanılır. Özellikle ev tipi ocaklar ve endüstriyel fırın parçaları için en etkili çözümü sunar. Ayrıca, yüzeye mükemmel tutunma sağlayarak ısı kaynaklı deformasyonları tamamen engeller. Bu sayede metal aksamlarınızın ömrünü belirgin şekilde uzatabilirsiniz.",
+      "en": "Heat Resistant Spray Paint is a specially formulated silicone-based paint designed to protect and renew surfaces exposed to high temperatures. This professional-grade product is ideal for use on heat-exposed surfaces such as machinery housings, exhaust systems, stove pipes, and barbecues. In particular, it offers an effective solution for household stoves and industrial oven components. Additionally, it provides excellent surface adhesion and helps protect against heat-related deterioration. As a result, it can significantly extend the service life of your metal components.",
+      "ar": "دهان على أساس السيليكون لحماية وتجديد الأسطح المعرّضة لدرجات حرارة عالية مثل هياكل الآلات وأنظمة العادم ومداخن المدافئ وأجهزة الشواء وقطع الأفران الصناعية. التصاق ممتاز وحماية من التلف الحراري وإطالة عمر القطع المعدنية.",
+      "ru": "Силиконовая краска для защиты и обновления поверхностей, подвергающихся высоким температурам: корпусов оборудования, выхлопных систем, печных труб, мангалов, бытовых печей и деталей промышленных печей. Отличная адгезия, защита от термического разрушения и продление срока службы металлических деталей."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "isiya-dayanikli-boya-1",
+        "ad": "ISIYA DAYANIKLI BOYA",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/isiya-dayanikli-boya.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 40,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Ambalaj görselinde '800 °C' yazıyor ama katalog metninde sıcaklık değeri yok. Sitede metin olarak yazılmadı (teyit bekliyor).",
+      "EN ad 'HEAT RESISTANT' ('Paint' kelimesi eksik)."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "vernik-sprey": {
+    "id": "vernik-sprey",
+    "slug": "vernik-sprey",
+    "kategori": "sprey-boya",
+    "sira": 58,
+    "aktif": true,
+    "ad": {
+      "tr": "Vernik Sprey",
+      "en": "Lacquer Spray",
+      "ar": "بخاخ الورنيش",
+      "ru": "Лак-спрей"
+    },
+    "aciklama": {
+      "tr": "Boyalı veya boyasız, ahşap, metal, seramik, kağıt gibi malzemelerin üstünde koruma amaçlı kullanılır. Çabuk kurur. Yüzeyi su, nem ve güneş ışınlarına karşı korur. Parlaklık verir. Ozon tabakasına zarar veren maddeler içermez. Değişik hava koşullarına dayanıklıdır. Mükemmel yapışma özelliğine sahiptir.",
+      "en": "It is used for protection purposes on painted or unpainted materials such as wood, metal, ceramic and paper. It dries easily. It protects surfaces against water, humidity and solar rays, gives brightness. It does not contain harmful substances for ozone",
+      "ar": "لحماية المواد المطلية وغير المطلية من الخشب والمعادن والسيراميك والورق. يجف بسهولة ويحمي من الماء والرطوبة وأشعة الشمس ويمنح لمعاناً. خالٍ من المواد الضارة بطبقة الأوزون.",
+      "ru": "Для защиты окрашенных и неокрашенных изделий из дерева, металла, керамики и бумаги. Легко сохнет, защищает от воды, влаги и солнечных лучей, придаёт блеск. Не содержит веществ, вредных для озонового слоя."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "vernik-sprey-1",
+        "ad": "VERNİK SPREY",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/vernik-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 41,
+    "kontrolGerekli": true,
+    "notlar": [
+      "EN açıklama yarım kalmış ('...harmful substances for ozone' noktasız bitiyor); TR'deki hava koşulları ve yapışma cümleleri EN'de yok."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "astar-boya-sprey": {
+    "id": "astar-boya-sprey",
+    "slug": "astar-boya-sprey",
+    "kategori": "sprey-boya",
+    "sira": 59,
+    "aktif": true,
+    "ad": {
+      "tr": "Astar Boya Sprey",
+      "en": "Primer Spray Paint",
+      "ar": "بخاخ البرايمر (الأساس)",
+      "ru": "Грунт-спрей"
+    },
+    "aciklama": {
+      "tr": "Boyama öncesinde yüzeyi hazırlamak ve boyanın ömrünü uzatmak için tasarlanmış profesyonel bir zemin ürünüdür. Ahşap, metal ve plastik yüzeylerde mükemmel sonuç verir. Sonraki boya katmanlarının yüzeye güçlü şekilde yapışmasını sağlar; boyanın dökülmesini, çatlamasını ve soyulmasını önler.",
+      "en": "A professional base coat designed to prepare the surface before painting and extend the life of the paint. It gives excellent results on wood, metal and plastic surfaces. It ensures subsequent paint layers adhere strongly and prevents the paint from flaking, cracking or peeling.",
+      "ar": "طبقة أساس احترافية لتحضير السطح قبل الطلاء وإطالة عمر الدهان. نتائج ممتازة على الخشب والمعادن والبلاستيك، ويضمن التصاق الطبقات التالية بقوة ويمنع التقشّر والتشقّق.",
+      "ru": "Профессиональный грунт для подготовки поверхности перед окраской и продления срока службы покрытия. Отлично работает по дереву, металлу и пластику, обеспечивает прочное сцепление последующих слоёв и предотвращает отслаивание и растрескивание краски."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "astar-boya-sprey-1",
+        "ad": "ASTAR BOYA",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [
+      {
+        "grup": "Astar & Pütür",
+        "kod": null,
+        "ad": "Metal Astarı",
+        "renk": "#8f8a86"
+      },
+      {
+        "grup": "Astar & Pütür",
+        "kod": null,
+        "ad": "Plastik Astarı",
+        "renk": "#e8e8e6"
+      },
+      {
+        "grup": "Astar & Pütür",
+        "kod": null,
+        "ad": "Pütür Siyah",
+        "renk": "#17171a"
+      },
+      {
+        "grup": "Astar & Pütür",
+        "kod": null,
+        "ad": "Pütür Gri",
+        "renk": "#8a8c8f"
+      }
+    ],
+    "gorsel": {
+      "ana": "/images/products/astar-boya-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 41,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Tablo adı 'ASTAR BOYA'. Renk tablosunda 'Metal Astarı' ve 'Plastik Astarı' ayrı geçiyor, ürün tablosunda tek satır."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "paspas-boyasi": {
+    "id": "paspas-boyasi",
+    "slug": "paspas-boyasi",
+    "kategori": "sprey-boya",
+    "sira": 60,
+    "aktif": true,
+    "ad": {
+      "tr": "Paspas Boyası",
+      "en": "Carpet Paint",
+      "ar": "دهان دواسات السيارة",
+      "ru": "Краска для автомобильных ковриков"
+    },
+    "aciklama": {
+      "tr": "Paspas Boyası, aracınızın zamanla solan ve aşınan paspaslarını yenilemek için özel olarak geliştirilmiş yüksek kaliteli bir akrilik çözümdür. Hem tekstil hem de kauçuk ve plastik yüzeylerde üstün örtücülük sağlar. Uygulamadan sadece 5 dakika sonra toz kuruması sağlayarak restorasyon sürecini hızlandırır ve +90 °C’ye kadar sıcaklık direnciyle uzun ömürlü bir performans sunar. Leke ve aşınmaları mükemmel şekilde gizler. Güçlü yapışma özelliği sayesinde dökülme yapmaz ve aracınızın iç mekanına estetik bir değer katar.",
+      "en": "Carpet Paint is a high-quality acrylic solution specially formulated to restore your vehicle's mats that have faded and worn over time. It provides superior coverage on textile, rubber, and plastic surfaces alike. The formula accelerates the restoration process by becoming dust-dry in just 5 minutes and offers long-lasting performance with heat resistance up to +90 °C. It perfectly conceals stains and abrasions. Thanks to its strong adhesion, it does not peel or flake, adding significant aesthetic value to your vehicle's interior.",
+      "ar": "محلول أكريليك عالي الجودة لتجديد دواسات السيارة الباهتة والمهترئة. تغطية ممتازة على النسيج والمطاط والبلاستيك. يجف من الغبار خلال 5 دقائق ويتحمّل حتى ‎+90‎ درجة مئوية. يخفي البقع والتآكل ولا يتقشّر.",
+      "ru": "Качественная акриловая краска для восстановления выцветших и потёртых ковриков. Отлично укрывает текстиль, резину и пластик. Высыхает от пыли за 5 минут, термостойкость до +90 °C. Скрывает пятна и потёртости, не отслаивается и улучшает вид салона."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "paspas-boyasi-1",
+        "ad": "PASPAS BOYASI",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 24,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/paspas-boyasi.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 42,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "putur-sprey": {
+    "id": "putur-sprey",
+    "slug": "putur-sprey",
+    "kategori": "sprey-boya",
+    "sira": 61,
+    "aktif": true,
+    "ad": {
+      "tr": "Pütür Sprey",
+      "en": "Undercoating Spray",
+      "ar": "بخاخ عازل الحصى (أندركوتينغ)",
+      "ru": "Антигравий (спрей)"
+    },
+    "aciklama": {
+      "tr": "Çentmelere karşı püskürtülebilir koruyucu. Ürün karakteristikleri. Tüm vernik sistemleri ile tekrar püskürtülebilir. Pas önleyici. Hava koşulları etkilerine karşı dayanıklı. Ses emici. Esnek kalır.",
+      "en": "Sprayable preservative against chippings. Re-sprayable with all lacquer systems. Anti-Rust. Resistant against the impacts of weather conditions. Sound-absorber. Remains flexible.",
+      "ar": "طبقة حماية قابلة للرش ضد ضربات الحصى. يمكن الطلاء فوقها بجميع أنظمة الدهان. مضادة للصدأ ومقاومة للطقس وعازلة للصوت وتبقى مرنة.",
+      "ru": "Защитное покрытие от ударов гравия. Перекрашивается любыми лакокрасочными системами. Антикоррозионное, устойчивое к погоде, шумопоглощающее, остаётся эластичным."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "putur-sprey-1",
+        "ad": "PÜTÜR SPREY",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [
+      {
+        "grup": "Astar & Pütür",
+        "kod": null,
+        "ad": "Metal Astarı",
+        "renk": "#8f8a86"
+      },
+      {
+        "grup": "Astar & Pütür",
+        "kod": null,
+        "ad": "Plastik Astarı",
+        "renk": "#e8e8e6"
+      },
+      {
+        "grup": "Astar & Pütür",
+        "kod": null,
+        "ad": "Pütür Siyah",
+        "renk": "#17171a"
+      },
+      {
+        "grup": "Astar & Pütür",
+        "kod": null,
+        "ad": "Pütür Gri",
+        "renk": "#8a8c8f"
+      }
+    ],
+    "gorsel": {
+      "ana": "/images/products/putur-sprey.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 42,
+    "kontrolGerekli": true,
+    "notlar": [
+      "TR açıklamada yazım sorunu: 'Çentmelere karşı...' ve tek başına 'Ürün karakteristikleri.' cümlesi.",
+      "Akrilik sayfasındaki renk tablosunda 'Pütür Siyah' ve 'Pütür Gri' var, ürün tablosunda tek satır (renk ayrımı yok)."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "aluminyum-sprey-boya": {
+    "id": "aluminyum-sprey-boya",
+    "slug": "aluminyum-sprey-boya",
+    "kategori": "sprey-boya",
+    "sira": 62,
+    "aktif": true,
+    "ad": {
+      "tr": "Alüminyum Sprey Boya",
+      "en": "Aluminium Spray Paint",
+      "ar": "دهان ألمنيوم بخاخ",
+      "ru": "Алюминиевая аэрозольная краска"
+    },
+    "aciklama": {
+      "tr": "İç ve dış mekândaki metal yüzeyleri korumak ve yenilemek için geliştirilmiş alüminyum renkli akrilik aerosol boyadır. Radyatör, kalorifer borusu, korkuluk, makine ve metal parçalarda gümüş grisi metalik bir görünüm sağlar; eskiyen yüzeyler kısa sürede bakımlı bir görünüme kavuşur.",
+      "en": "An aluminium-coloured acrylic aerosol paint developed to protect and renew indoor and outdoor metal surfaces. It gives a silver-grey metallic look on radiators, heating pipes, railings, machinery and metal parts, quickly restoring worn surfaces to a well-kept appearance.",
+      "ar": "دهان أكريليك بلون الألمنيوم لحماية وتجديد الأسطح المعدنية الداخلية والخارجية. يمنح مظهراً معدنياً فضياً رمادياً للمشعات وأنابيب التدفئة والدرابزين والآلات والقطع المعدنية.",
+      "ru": "Акриловая аэрозольная краска алюминиевого цвета для защиты и обновления металлических поверхностей внутри и снаружи. Придаёт серебристо-серый металлический вид радиаторам, трубам отопления, перилам, оборудованию и деталям, быстро восстанавливая ухоженный вид."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "aluminyum-sprey-boya-1",
+        "ad": "ALÜMİNYUM SPREY BOYA",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/aluminyum-sprey-boya.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 43,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "metalik-sprey-boya": {
+    "id": "metalik-sprey-boya",
+    "slug": "metalik-sprey-boya",
+    "kategori": "sprey-boya",
+    "sira": 63,
+    "aktif": true,
+    "ad": {
+      "tr": "Metalik Sprey Boya",
+      "en": "Metallic Spray Paint",
+      "ar": "دهان ميتاليك بخاخ",
+      "ru": "Металлик аэрозольная краска"
+    },
+    "aciklama": {
+      "tr": "İç mekân projelerine estetik ve modern bir dokunuş sağlayan çok amaçlı dekoratif boyadır. Gümüş, altın yaldız, alüminyum, metalik gri ve siyah gibi renk seçenekleriyle ahşap, metal, cam ve seramik yüzeylerde kusursuz görünüm sunar. Bisiklet ve motosiklet aksamlarında canlı metalik parlaklık sağlar.",
+      "en": "A multi-purpose decorative paint that adds an aesthetic, modern touch to interior projects. With colour options such as silver, gold leaf, aluminium, metallic grey and black, it delivers a flawless finish on wood, metal, glass and ceramic. It gives a vivid metallic shine on bicycle and motorcycle parts.",
+      "ar": "دهان ديكور متعدد الاستخدامات يضيف لمسة عصرية للمشاريع الداخلية. ألوان فضي وذهبي ورقي وألمنيوم ورمادي ميتاليك وأسود. يعطي نتيجة مثالية على الخشب والمعادن والزجاج والسيراميك، ولمعاناً معدنياً حيوياً لقطع الدراجات.",
+      "ru": "Многоцелевая декоративная краска для эстетичных современных интерьерных проектов. Цвета: серебро, сусальное золото, алюминий, серый металлик и чёрный. Безупречно ложится на дерево, металл, стекло и керамику, придаёт яркий металлический блеск деталям велосипедов и мотоциклов."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "metalik-sprey-boya-1",
+        "ad": "METALİK SPREY BOYA",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/metalik-sprey-boya.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 43,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Renk çelişkisi: açıklamada 'gümüş, altın yaldız, alüminyum, metalik gri ve siyah'; Akrilik sayfasındaki 'Metalik' renk grubunda 'Kırmızı, Yeşil, Mavi, Siyah'."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "efekt-sprey-boya": {
+    "id": "efekt-sprey-boya",
+    "slug": "efekt-sprey-boya",
+    "kategori": "sprey-boya",
+    "sira": 64,
+    "aktif": true,
+    "ad": {
+      "tr": "Efekt Sprey Boya",
+      "en": "Effect Spray Paint",
+      "ar": "دهان بتأثير خاص",
+      "ru": "Декоративная краска с эффектом"
+    },
+    "aciklama": {
+      "tr": "İç mekândaki objelere estetik bir dokunuş katmak ve profesyonel eskitme görünümleri elde etmek için tasarlanmıştır. Ahşap, metal, cam, seramik ve sert plastik yüzeylerde kullanılabilir. Ayna ve resim çerçevelerinde antika hava yaratır; gümüş, altın yaldız ve alüminyum renk seçenekleri sunar.",
+      "en": "Designed to add an aesthetic touch to interior objects and achieve professional antique-look finishes. It can be used on wood, metal, glass, ceramic and hard plastic surfaces. It creates an antique look on mirror and picture frames and is available in silver, gold leaf and aluminium.",
+      "ar": "لإضفاء لمسة جمالية على قطع الديكور الداخلي والحصول على مظهر عتيق احترافي. للخشب والمعادن والزجاج والسيراميك والبلاستيك الصلب، ويمنح إطارات المرايا واللوحات مظهراً أثرياً. متوفر بالفضي والذهبي الورقي والألمنيوم.",
+      "ru": "Для эстетичного оформления предметов интерьера и профессионального эффекта «под старину». Подходит для дерева, металла, стекла, керамики и твёрдого пластика; создаёт антикварный вид рамам зеркал и картин. Доступна в цветах серебро, сусальное золото и алюминий."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "efekt-sprey-boya-1",
+        "ad": "EFEKT SPREY BOYA",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/efekt-sprey-boya.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 44,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Renk çelişkisi: açıklamada 'gümüş, altın yaldız ve alüminyum'; renk tablosunda 'Altın, Krom, Alüminyum'."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "floresan-sprey-boya": {
+    "id": "floresan-sprey-boya",
+    "slug": "floresan-sprey-boya",
+    "kategori": "sprey-boya",
+    "sira": 65,
+    "aktif": true,
+    "ad": {
+      "tr": "Floresan Sprey Boya",
+      "en": "Fluorescent Spray Paint",
+      "ar": "دهان فلوريسنت بخاخ",
+      "ru": "Флуоресцентная аэрозольная краска"
+    },
+    "aciklama": {
+      "tr": "İç ve dış mekânlarda yüksek görünürlük ve dikkat çekici renkler elde etmek için tasarlanmış özel bir boyadır. Ahşap, metal, cam, seramik ve sert plastik yüzeylerde mükemmel sonuç verir. DIY projeleri, hobi çalışmaları, bisiklet ve motosiklet boyamada göz alıcı bir parlaklık sunar.",
+      "en": "A special paint designed to achieve high visibility and eye-catching colours indoors and outdoors. It gives excellent results on wood, metal, glass, ceramic and hard plastic surfaces. It provides a striking brightness in DIY projects, hobby work and bicycle and motorcycle painting.",
+      "ar": "دهان خاص لرؤية عالية وألوان لافتة في الداخل والخارج. نتائج ممتازة على الخشب والمعادن والزجاج والسيراميك والبلاستيك الصلب، ولمعان مميز في مشاريع الهوايات وطلاء الدراجات.",
+      "ru": "Специальная краска для высокой заметности и ярких цветов внутри и снаружи. Отлично ложится на дерево, металл, стекло, керамику и твёрдый пластик. Даёт эффектную яркость в DIY-проектах, хобби и покраске велосипедов и мотоциклов."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "floresan-sprey-boya-1",
+        "ad": "FLORESAN SPREY BOYA",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [
+      {
+        "grup": "Floresan",
+        "kod": null,
+        "ad": "Mavi",
+        "renk": "#2e4ad8"
+      },
+      {
+        "grup": "Floresan",
+        "kod": null,
+        "ad": "Sarı",
+        "renk": "#fff100"
+      },
+      {
+        "grup": "Floresan",
+        "kod": null,
+        "ad": "Kırmızı",
+        "renk": "#ff2e29"
+      }
+    ],
+    "gorsel": {
+      "ana": "/images/products/floresan-sprey-boya.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 44,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "traktor-sprey-boya": {
+    "id": "traktor-sprey-boya",
+    "slug": "traktor-sprey-boya",
+    "kategori": "sprey-boya",
+    "sira": 66,
+    "aktif": true,
+    "ad": {
+      "tr": "Traktör Sprey Boya",
+      "en": "Tractor Spray Paint",
+      "ar": "دهان الجرارات بخاخ",
+      "ru": "Краска для тракторов (спрей)"
+    },
+    "aciklama": {
+      "tr": "Tarım makineleri ve ağır sanayi araçları için formüle edilmiş yüksek kaliteli bir kaplama ürünüdür. New Holland, John Deere ve Massey Ferguson gibi markaların özgün renk tonlarını yansıtacak şekilde üretilmiştir. Çizik ve renk kayıplarını gidererek makinelerin orijinal görünümünü korur.",
+      "en": "A high-quality coating formulated for agricultural machinery and heavy industrial vehicles. It is produced to match the original colour shades of brands such as New Holland, John Deere and Massey Ferguson. It covers scratches and colour loss, preserving the original look of machines.",
+      "ar": "طلاء عالي الجودة للآلات الزراعية والمركبات الصناعية الثقيلة، بدرجات ألوان مطابقة لعلامات مثل New Holland وJohn Deere وMassey Ferguson. يغطي الخدوش وفقدان اللون ويحافظ على المظهر الأصلي للآلات.",
+      "ru": "Высококачественное покрытие для сельхозтехники и тяжёлых промышленных машин. Изготавливается в оригинальных оттенках таких марок, как New Holland, John Deere и Massey Ferguson. Скрывает царапины и выцветание, сохраняя оригинальный вид техники."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "traktor-sprey-boya-1",
+        "ad": "TRAKTÖR SPREY BOYA",
+        "olcu": "400 ML",
+        "ozellik": null,
+        "koliAdet": 12,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [
+      {
+        "grup": "Traktör",
+        "kod": null,
+        "ad": "New Holland Mavi",
+        "renk": "#1f4e9d"
+      },
+      {
+        "grup": "Traktör",
+        "kod": null,
+        "ad": "M. Ferguson Kırmızı",
+        "renk": "#c7201f"
+      },
+      {
+        "grup": "Traktör",
+        "kod": null,
+        "ad": "John Deere Yeşil",
+        "renk": "#2e8b3a"
+      }
+    ],
+    "gorsel": {
+      "ana": "/images/products/traktor-sprey-boya.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 45,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "arac-yikama-eldiveni": {
+    "id": "arac-yikama-eldiveni",
+    "slug": "arac-yikama-eldiveni",
+    "kategori": "tekstil",
+    "sira": 67,
+    "aktif": true,
+    "ad": {
+      "tr": "Araç Yıkama Eldiveni",
+      "en": "Car Wash Mitt",
+      "ar": "قفاز غسيل السيارات",
+      "ru": "Рукавица для мойки автомобиля"
+    },
+    "aciklama": {
+      "tr": "Araç yıkamada boyayı çizmeden köpüğü yüzeye eşit dağıtan, yumuşak dokulu yıkama eldivenidir. 2 mm sünger destekli yapısı kiri tutarak boyadan uzaklaştırır; ele tam oturan formu sayesinde rahat ve kontrollü bir yıkama sağlar.",
+      "en": "A soft-textured wash mitt that spreads foam evenly over the surface without scratching the paint. Its 2 mm sponge-backed structure traps dirt and lifts it away from the paint, while its well-fitting shape ensures comfortable, controlled washing.",
+      "ar": "قفاز ناعم يوزّع الرغوة بالتساوي دون خدش الطلاء. بطانة إسفنجية بسماكة 2 مم تحتجز الأوساخ وتبعدها عن الطلاء، وشكله المريح يضمن غسيلاً مريحاً ومتحكّماً به.",
+      "ru": "Мягкая рукавица равномерно распределяет пену, не царапая лак. Основа из губки 2 мм захватывает грязь и отводит её от поверхности, а удобная форма обеспечивает комфортную и контролируемую мойку."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "arac-yikama-eldiveni-1",
+        "ad": "ARAÇ YIKAMA ELDİVENİ",
+        "olcu": "2 MM SÜNGER",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/arac-yikama-eldiveni.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 47,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "mikrofiber-temizlik-bezi-40x40-2-li": {
+    "id": "mikrofiber-temizlik-bezi-40x40-2-li",
+    "slug": "mikrofiber-temizlik-bezi-40x40-2-li",
+    "kategori": "tekstil",
+    "sira": 68,
+    "aktif": true,
+    "ad": {
+      "tr": "Mikrofiber Temizlik Bezi 40×40 2’li",
+      "en": "Microfibre Cloth 40×40 cm, 2-Pack",
+      "ar": "قطعة مايكروفايبر 40×40 سم، عبوة 2",
+      "ru": "Салфетка из микрофибры 40×40 см, 2 шт."
+    },
+    "aciklama": {
+      "tr": "%100 mikrofiber ve 160 gsm gramajlı dokusuyla tüm yüzeylerde lekesiz temizlik sağlar. Hav ve tüy bırakmaz; 2’li ekonomik paketi ile araç, ev ve iş yeri temizliği için pratik bir çözümdür.",
+      "en": "With its 100% microfibre, 160 gsm texture it provides streak-free cleaning on all surfaces. It leaves no lint or fluff; the economical 2-pack is a practical solution for car, home and workplace cleaning.",
+      "ar": "مايكروفايبر 100% بوزن 160 غ/م² لتنظيف بلا خطوط على جميع الأسطح. لا تترك وبراً؛ عبوة اقتصادية من قطعتين للسيارة والمنزل والعمل.",
+      "ru": "100% микрофибра плотностью 160 г/м² — очистка без разводов на любых поверхностях. Не оставляет ворса; экономичная упаковка из 2 шт. для автомобиля, дома и работы."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "mikrofiber-temizlik-bezi-40x40-2-li-1",
+        "ad": "MİKROFİBER TEMİZLİK BEZİ (EKO)",
+        "olcu": "40X40 CM",
+        "ozellik": "160 GSM",
+        "koliAdet": 2,
+        "koliBirim": "paket",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/mikrofiber-temizlik-bezi-40x40-2-li.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 47,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Tabloda ad '(EKO)' ekiyle geçiyor, başlıkta yok."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "mikrofiber-cam-bezi-50x70-cm": {
+    "id": "mikrofiber-cam-bezi-50x70-cm",
+    "slug": "mikrofiber-cam-bezi-50x70-cm",
+    "kategori": "tekstil",
+    "sira": 69,
+    "aktif": true,
+    "ad": {
+      "tr": "Mikrofiber Cam Bezi 50×70 cm",
+      "en": "Microfibre Glass Cloth 50×70 cm",
+      "ar": "قطعة مايكروفايبر للزجاج 50×70 سم",
+      "ru": "Салфетка из микрофибры для стекла 50×70 см"
+    },
+    "aciklama": {
+      "tr": "Baklava desenli özel mikrofiber dokusuyla cam, ayna ve parlak yüzeylerde iz ve leke bırakmadan temizlik sağlar. Geniş 50×70 cm ölçüsü sayesinde araç camlarını tek seferde hızlı ve kolayca kurular.",
+      "en": "With its special diamond-pattern microfibre texture it cleans glass, mirrors and glossy surfaces without leaving streaks or marks. Its large 50×70 cm size dries vehicle windows quickly and easily in one go.",
+      "ar": "نسيج مايكروفايبر خاص بنقشة معيّنات ينظّف الزجاج والمرايا والأسطح اللامعة دون خطوط. حجمها الكبير يجفّف زجاج السيارة بسرعة وبمرة واحدة.",
+      "ru": "Специальная микрофибра с ромбовидным плетением очищает стёкла, зеркала и глянцевые поверхности без разводов. Большой размер 50×70 см позволяет быстро вытереть стёкла автомобиля за один раз."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "mikrofiber-cam-bezi-50x70-cm-1",
+        "ad": "MİKROFİBER CAM BEZİ (BAKLAVA DESEN)",
+        "olcu": "50X70 CM",
+        "ozellik": null,
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/mikrofiber-cam-bezi-50x70-cm.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 48,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "mikrofiber-temizlik-cam-bezi-seti": {
+    "id": "mikrofiber-temizlik-cam-bezi-seti",
+    "slug": "mikrofiber-temizlik-cam-bezi-seti",
+    "kategori": "tekstil",
+    "sira": 70,
+    "aktif": true,
+    "ad": {
+      "tr": "Mikrofiber Temizlik & Cam Bezi Seti",
+      "en": "Microfibre Cleaning & Glass Cloth Set",
+      "ar": "طقم قطع مايكروفايبر للتنظيف والزجاج",
+      "ru": "Набор салфеток из микрофибры: универсальная и для стекла"
+    },
+    "aciklama": {
+      "tr": "Bir temizlik bezi ve bir cam bezinden oluşan 2’li set, araç içi ve dışı bakımda her yüzey için doğru bezi sunar. 160 gsm mikrofiber doku tozu ve kiri tutar, camlarda iz bırakmaz.",
+      "en": "This 2-piece set of one cleaning cloth and one glass cloth offers the right cloth for every surface in interior and exterior car care. The 160 gsm microfibre texture traps dust and dirt and leaves no streaks on glass.",
+      "ar": "طقم من قطعتين، واحدة للتنظيف وأخرى للزجاج، للعناية بالمقصورة والهيكل. مايكروفايبر بوزن 160 غ/م² يحتجز الغبار ولا يترك خطوطاً على الزجاج.",
+      "ru": "Набор из 2 салфеток — для очистки и для стекла — подходит для всех поверхностей при уходе за салоном и кузовом. Микрофибра 160 г/м² собирает пыль и грязь и не оставляет разводов на стекле."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "mikrofiber-temizlik-cam-bezi-seti-1",
+        "ad": "MİKROFİBER TEMİZLİK + CAM BEZİ SETİ",
+        "olcu": "40X40 CM",
+        "ozellik": "160 GSM",
+        "koliAdet": 2,
+        "koliBirim": "set",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/mikrofiber-temizlik-cam-bezi-seti.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 48,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "mikrofiber-temizlik-bezi-50x70-cm": {
+    "id": "mikrofiber-temizlik-bezi-50x70-cm",
+    "slug": "mikrofiber-temizlik-bezi-50x70-cm",
+    "kategori": "tekstil",
+    "sira": 71,
+    "aktif": true,
+    "ad": {
+      "tr": "Mikrofiber Temizlik Bezi 50×70 cm",
+      "en": "Microfibre Cleaning Cloth 50×70 cm",
+      "ar": "قطعة مايكروفايبر 50×70 سم",
+      "ru": "Салфетка из микрофибры 50×70 см"
+    },
+    "aciklama": {
+      "tr": "200 gsm gramajlı yoğun mikrofiber dokusuyla yüksek su emiciliği ve güçlü kir tutma sağlar. Geniş ölçüsü sayesinde araç kurulama ve genel temizlik işlerinde zaman kazandırır; çizik ve tüy bırakmaz.",
+      "en": "With its dense 200 gsm microfibre texture it offers high water absorption and strong dirt retention. Its large size saves time in car drying and general cleaning, and it leaves no scratches or lint.",
+      "ar": "مايكروفايبر كثيف بوزن 200 غ/م² بامتصاص عالٍ للماء واحتجاز قوي للأوساخ. حجمها الكبير يوفّر الوقت في تجفيف السيارة والتنظيف العام دون خدوش أو وبر.",
+      "ru": "Плотная микрофибра 200 г/м² с высокой впитываемостью и удержанием грязи. Большой размер экономит время при сушке автомобиля и уборке, не оставляет царапин и ворса."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "mikrofiber-temizlik-bezi-50x70-cm-1",
+        "ad": "MİKROFİBER TEMİZLİK BEZİ",
+        "olcu": "50X70 CM",
+        "ozellik": "200 GSM",
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/mikrofiber-temizlik-bezi-50x70-cm.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 49,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "guderi-bez-50x70-cm": {
+    "id": "guderi-bez-50x70-cm",
+    "slug": "guderi-bez-50x70-cm",
+    "kategori": "tekstil",
+    "sira": 72,
+    "aktif": true,
+    "ad": {
+      "tr": "Güderi Bez 50×70 cm",
+      "en": "Chamois Cloth 50×70 cm",
+      "ar": "قطعة شمواه 50×70 سم",
+      "ru": "Замшевая салфетка 50×70 см"
+    },
+    "aciklama": {
+      "tr": "Yıkama sonrası araç yüzeyindeki suyu hızla çeken, boyada iz bırakmayan oto güderi bezidir. 200 gsm dokusu yumuşak ve dayanıklıdır; cam ve kaportada parlak, lekesiz bir sonuç sağlar.",
+      "en": "A car chamois that quickly absorbs water from the vehicle surface after washing and leaves no marks on the paint. Its 200 gsm texture is soft and durable, giving a shiny, streak-free finish on glass and bodywork.",
+      "ar": "شمواه للسيارات تمتص الماء بسرعة بعد الغسيل ولا تترك أثراً على الطلاء. ناعمة ومتينة بوزن 200 غ/م²، تمنح الزجاج والهيكل لمعاناً بلا خطوط.",
+      "ru": "Автомобильная замша быстро впитывает воду после мойки и не оставляет следов на лаке. Мягкая и прочная, 200 г/м², придаёт стеклу и кузову блеск без разводов."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "guderi-bez-50x70-cm-1",
+        "ad": "OTO GÜDERİ BEZ",
+        "olcu": "50X70 CM",
+        "ozellik": "200 GSM",
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/guderi-bez-50x70-cm.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 49,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "extra-kalin-tank-bezi-50x70-cm": {
+    "id": "extra-kalin-tank-bezi-50x70-cm",
+    "slug": "extra-kalin-tank-bezi-50x70-cm",
+    "kategori": "tekstil",
+    "sira": 73,
+    "aktif": true,
+    "ad": {
+      "tr": "Extra Kalın Tank Bezi 50×70 cm",
+      "en": "Extra Thick Tank Cloth 50×70 cm",
+      "ar": "قطعة تانك فائقة السماكة 50×70 سم",
+      "ru": "Сверхплотная салфетка «Танк» 50×70 см"
+    },
+    "aciklama": {
+      "tr": "420 gsm ekstra kalın mikrofiber dokusuyla yüksek su emme kapasitesi sunar. Araç kurulama, cila sonrası silme ve detaylı temizlik işlerinde profesyonel sonuç verir; çizik bırakmaz.",
+      "en": "Its extra thick 420 gsm microfibre texture offers high water absorption capacity. It delivers professional results in car drying, wiping after polishing and detailed cleaning, without leaving scratches.",
+      "ar": "مايكروفايبر فائق السماكة بوزن 420 غ/م² بقدرة امتصاص عالية. نتائج احترافية في تجفيف السيارة والمسح بعد التلميع والتنظيف التفصيلي دون خدوش.",
+      "ru": "Сверхплотная микрофибра 420 г/м² с высокой впитывающей способностью. Профессиональный результат при сушке автомобиля, снятии полироли и детальной очистке без царапин."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "extra-kalin-tank-bezi-50x70-cm-1",
+        "ad": "EXTRA KALIN TANK BEZİ",
+        "olcu": "50X70 CM",
+        "ozellik": "420 GSM",
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/extra-kalin-tank-bezi-50x70-cm.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 50,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "cift-tarafli-kurulama-bezi-40x50": {
+    "id": "cift-tarafli-kurulama-bezi-40x50",
+    "slug": "cift-tarafli-kurulama-bezi-40x50",
+    "kategori": "tekstil",
+    "sira": 74,
+    "aktif": true,
+    "ad": {
+      "tr": "Çift Taraflı Kurulama Bezi 40×50",
+      "en": "Double-Sided Drying Towel 40×50 cm",
+      "ar": "منشفة تجفيف بوجهين 40×50 سم",
+      "ru": "Двусторонняя сушильная салфетка 40×50 см"
+    },
+    "aciklama": {
+      "tr": "Mikrofiber ve welsoft yüzeyden oluşan çift taraflı yapısıyla hem kurulama hem de son parlatma için idealdir. 420 gsm kalın dokusu suyu hızla emer, boyayı çizmeden kusursuz bir yüzey bırakır.",
+      "en": "With its double-sided microfibre and welsoft structure it is ideal for both drying and final buffing. Its thick 420 gsm texture absorbs water quickly and leaves a flawless surface without scratching the paint.",
+      "ar": "بنية مزدوجة من المايكروفايبر والويلسوفت مثالية للتجفيف والتلميع النهائي. سماكة 420 غ/م² تمتص الماء بسرعة وتترك سطحاً مثالياً دون خدش الطلاء.",
+      "ru": "Двусторонняя структура из микрофибры и велсофта идеальна для сушки и финальной полировки. Плотность 420 г/м², быстро впитывает воду и оставляет безупречную поверхность без царапин."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "cift-tarafli-kurulama-bezi-40x50-1",
+        "ad": "ÇİFT TARAFLI KURULAMA BEZİ (MİKROFİBER + WELSOFT)",
+        "olcu": "40X50 CM",
+        "ozellik": "420 GSM",
+        "koliAdet": 1,
+        "koliBirim": "adet",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/cift-tarafli-kurulama-bezi-40x50.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 50,
+    "kontrolGerekli": false,
+    "notlar": [],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  },
+  "mikrofiber-temizlik-bezi-30x30-4-lu": {
+    "id": "mikrofiber-temizlik-bezi-30x30-4-lu",
+    "slug": "mikrofiber-temizlik-bezi-30x30-4-lu",
+    "kategori": "tekstil",
+    "sira": 75,
+    "aktif": true,
+    "ad": {
+      "tr": "Mikrofiber Temizlik Bezi 30×30 4’lü",
+      "en": "Microfibre Cloth 30×30 cm, 4-Pack",
+      "ar": "قطعة مايكروفايبر 30×30 سم، عبوة 4",
+      "ru": "Салфетка из микрофибры 30×30 см, 4 шт."
+    },
+    "aciklama": {
+      "tr": "%100 mikrofiber ve 160 gsm gramajlı dokusuyla tüm yüzeylerde lekesiz temizlik sağlar. Hav ve tüy bırakmaz; 4’lü ekonomik paketi ile evin, aracın ve iş yerinin her bölümü için ayrı bez kullanma imkânı sunar.",
+      "en": "With its 100% microfibre, 160 gsm texture it provides streak-free cleaning on all surfaces. It leaves no lint or fluff; the economical 4-pack lets you use a separate cloth for each area of the home, car and workplace.",
+      "ar": "مايكروفايبر 100% بوزن 160 غ/م² لتنظيف بلا خطوط على جميع الأسطح. لا تترك وبراً؛ عبوة اقتصادية من 4 قطع لاستخدام قطعة منفصلة لكل مكان.",
+      "ru": "100% микрофибра плотностью 160 г/м² — очистка без разводов на любых поверхностях. Не оставляет ворса; экономичная упаковка из 4 шт. позволяет использовать отдельную салфетку для дома, автомобиля и работы."
+    },
+    "digerAdlar": [],
+    "ceviri": {
+      "ar": "taslak",
+      "ru": "taslak"
+    },
+    "varyantlar": [
+      {
+        "id": "mikrofiber-temizlik-bezi-30x30-4-lu-1",
+        "ad": "MİKROFİBER TEMİZLİK BEZİ (EKO)",
+        "olcu": "30X30 CM",
+        "ozellik": "160 GSM",
+        "koliAdet": 4,
+        "koliBirim": "paket",
+        "urunKodu": null,
+        "barkod": null,
+        "fiyat": null
+      }
+    ],
+    "renkler": [],
+    "gorsel": {
+      "ana": "/images/products/mikrofiber-temizlik-bezi-30x30-4-lu.webp",
+      "galeri": [],
+      "kaynak": "katalog-stok"
+    },
+    "belgeler": {
+      "sds": null,
+      "tds": null
+    },
+    "katalogSayfasi": 51,
+    "kontrolGerekli": true,
+    "notlar": [
+      "Tabloda ad '(EKO)' ekiyle geçiyor, başlıkta yok."
+    ],
+    "guncelleme": "2026-12-11T13:21:02.972Z"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "site": {
+    "telefon": "0 (850) 307 04 47",
+    "adres": "İstasyon Mah. Yarış Çıkmazı Sk. No:1 İSTİM B Blok Zemin Kat No: 40 Tuzla / İSTANBUL",
+    "eposta": "",
+    "bildirimEposta": "",
+    "whatsapp": "",
+    "sosyal": {
+      "instagram": "",
+      "facebook": "",
+      "linkedin": "",
+      "youtube": "",
+      "x": ""
+    },
+    "unvan": "",
+    "haritaSorgu": "İstasyon Mah. Yarış Çıkmazı Sk. No:1 İSTİM B Blok Tuzla İstanbul",
+    "paraBirimi": "TRY",
+    "hakkimizda": {
+      "tr": "Otomotiv ve hırdavat sektörleri için yeni nesil bakım ürünleri geliştiren MAX-FİT, bakım ve onarım süreçlerini hızlandırırken aynı zamanda yüksek kalitesiyle en sağlıklı çözümleri sunuyor. MAX-FİT ürünleri, zamandan ve insan gücünden tasarruf sağlıyor. Teknik aerosol, katkı ve sıvı grubu olarak tüketiciye farklı ve özel seçenekler sunan MAX-FİT, kısa sürede tercih edilen bir marka olmayı başardı. Servislerin ve son kullanıcıların beklentilerinin üzerinde bir kaliteyle, mümkün olan en kısa sürede ve maksimum verimlilikle hizmet vermeye devam ediyor. Yurt içinde ve yurt dışında bayilikler kanalıyla tüketiciye ulaşan MAX-FİT, Ar-Ge çalışmaları ve ürün geliştirme süreçlerine devam ediyor. Hedefimiz, otomotiv ve hırdavat alanlarında süreçleri daha da kolaylaştıran, yüksek performanslı yepyeni ürünler geliştirmek.",
+      "en": "Developing new generation maintenance products for the automotive and hardware industries, MAX-FİT speeds up maintenance and repair processes while offering the healthiest solutions with its high quality. MAX-FİT products save time and manpower. Offering different and special options to the consumer as a technical aerosol, additive and liquid group, MAX-FİT managed to become a preferred brand in a short time. It continues to serve in the shortest possible time and with maximum efficiency, with a quality that exceeds the expectations of services and end users. MAX-FİT, which reaches the consumer through dealerships at home and abroad, continues its R&D studies and product development processes. Our goal is to develop brand new high-performance products that make processes easier in the automotive and hardware industries.",
+      "ar": "تطوّر MAX-FİT منتجات صيانة من الجيل الجديد لقطاعي السيارات والعدد والأدوات، فتسرّع عمليات الصيانة والإصلاح وتقدّم في الوقت نفسه أفضل الحلول بجودة عالية. توفّر منتجات MAX-FİT الوقت والجهد. ومن خلال مجموعاتها من البخاخات التقنية والإضافات والسوائل، استطاعت MAX-FİT أن تصبح علامة مفضّلة في وقت قصير. وتواصل خدمة مراكز الصيانة والمستخدمين بجودة تفوق التوقعات وبأقصى كفاءة. تصل MAX-FİT إلى المستهلكين عبر وكلاء داخل تركيا وخارجها، وتواصل أعمال البحث والتطوير وتطوير المنتجات. هدفنا تطوير منتجات جديدة عالية الأداء تجعل العمل في مجالي السيارات والعدد أسهل.",
+      "ru": "MAX-FİT разрабатывает средства ухода нового поколения для автомобильной отрасли и рынка хозтоваров, ускоряя техническое обслуживание и ремонт и предлагая самые надёжные решения высокого качества. Продукция MAX-FİT экономит время и трудозатраты. Предлагая широкий выбор технических аэрозолей, присадок и жидкостей, MAX-FİT за короткое время стала востребованным брендом. Мы продолжаем работать с качеством выше ожиданий сервисов и конечных пользователей — максимально быстро и эффективно. MAX-FİT поставляет продукцию через дилеров в Турции и за рубежом и продолжает исследования и разработку новых продуктов. Наша цель — создавать высокоэффективные продукты, которые делают работу в автомобильной сфере и сфере хозтоваров ещё проще."
+    },
+    "fasonBaslik": {
+      "tr": "Fason Üretim",
+      "en": "Private Label",
+      "ru": "Собственная марка",
+      "ar": "علامتك التجارية"
+    },
+    "fasonMetin": {
+      "tr": "Uzman kadromuz ile markanızı en iyi yansıtan ürünleri üretmekteyiz. İster sizin spesifikasyonlarınıza göre, isterseniz bizim geliştirdiğimiz spesifikasyonlara göre, karşılıklı imzalanan fason üretim sözleşmesi dahilinde üretim yapmaktayız.",
+      "en": "We manufacture products which reflect your brand impeccably. Production can be carried out according to your specifications or ours, under a mutually signed contract.",
+      "ru": "Мы производим продукты, которые безупречно отражают ваш бренд. Производство может осуществляться в соответствии с вашими требованиями или нашими спецификациями на основании взаимно подписанного контракта.",
+      "ar": "بإمكاننا صناعة المنتجات التي تعكس علامتك التجارية بالشكل الذي تختاره. يمكن أن يتم الإنتاج وفقاً لمواصفاتك أو وفق خصائص محددة، عن طريق إبرام عقد موقّع متبادل بين الطرفين."
+    },
+    "sss": [
+      {
+        "id": "sss-1",
+        "soru": {
+          "tr": "Fiyatları sitede neden göremiyorum?",
+          "en": "Why can't I see prices on the website?",
+          "ar": "لماذا لا أرى الأسعار على الموقع؟",
+          "ru": "Почему на сайте не указаны цены?"
+        },
+        "cevap": {
+          "tr": "MAX-FİT ürünleri bayi kanalıyla satılır; fiyatlar bayi grubuna göre değişir. Bayilerimiz “Bayi Girişi”nden kendilerine özel fiyat listesini görebilir. Bayimiz değilseniz ürünleri teklif listesine ekleyip tek seferde fiyat teklifi isteyebilirsiniz.",
+          "en": "MAX-FİT products are sold through dealers and prices depend on the dealer group. Our dealers can see their own price list via “Dealer Login”. If you are not a dealer, add products to your quote list and request a quote in one go.",
+          "ar": "تُباع منتجات MAX-FİT عبر الوكلاء وتختلف الأسعار حسب مجموعة الوكيل. يمكن لوكلائنا رؤية قائمة أسعارهم الخاصة من «دخول الوكلاء». إن لم تكن وكيلاً، أضف المنتجات إلى قائمة العروض واطلب عرض سعر دفعة واحدة.",
+          "ru": "Продукция MAX-FİT продаётся через дилеров, цены зависят от дилерской группы. Дилеры видят свой прайс-лист в разделе «Вход для дилеров». Если вы не дилер, добавьте товары в список и запросите коммерческое предложение за один раз."
+        }
+      },
+      {
+        "id": "sss-2",
+        "soru": {
+          "tr": "Teklif nasıl alırım?",
+          "en": "How do I request a quote?",
+          "ar": "كيف أطلب عرض سعر؟",
+          "ru": "Как запросить коммерческое предложение?"
+        },
+        "cevap": {
+          "tr": "İlgilendiğiniz ürünlerin sayfasında hacim/ölçüyü ve koli adedini seçip “Teklif Listesine Ekle”ye basın. Ardından Teklif Listesi sayfasında iletişim bilgilerinizi girip formu gönderin. Ekibimiz en kısa sürede size dönüş yapar.",
+          "en": "On each product page, choose the size and number of boxes and click “Add to Quote List”. Then fill in your contact details on the Quote List page and send the form. Our team will get back to you shortly.",
+          "ar": "في صفحة كل منتج اختر الحجم وعدد الكراتين واضغط «أضف إلى قائمة العروض»، ثم أدخل بيانات التواصل في صفحة قائمة العروض وأرسل النموذج. سيتواصل معك فريقنا قريباً.",
+          "ru": "На странице товара выберите объём и количество коробок и нажмите «Добавить в список». Затем на странице списка укажите контактные данные и отправьте форму. Мы свяжемся с вами в ближайшее время."
+        }
+      },
+      {
+        "id": "sss-3",
+        "soru": {
+          "tr": "Minimum sipariş miktarı nedir?",
+          "en": "What is the minimum order quantity?",
+          "ar": "ما الحد الأدنى للطلب؟",
+          "ru": "Каков минимальный объём заказа?"
+        },
+        "cevap": {
+          "tr": "Ürünler koli halinde satılır; her ürünün koli içi adedi ürün sayfasındaki tabloda yazar. Toplam minimum sipariş tutarı için lütfen bizimle iletişime geçin.",
+          "en": "Products are sold by the box; the quantity per box is shown in the table on each product page. Please contact us for the minimum total order.",
+          "ar": "تُباع المنتجات بالكرتونة، ويظهر عدد القطع في كل كرتونة في جدول صفحة المنتج. يرجى التواصل معنا لمعرفة الحد الأدنى لإجمالي الطلب.",
+          "ru": "Товары продаются коробками; количество в коробке указано в таблице на странице товара. Минимальную сумму заказа уточняйте у нас."
+        }
+      },
+      {
+        "id": "sss-4",
+        "soru": {
+          "tr": "Nasıl bayi olabilirim?",
+          "en": "How can I become a dealer?",
+          "ar": "كيف أصبح وكيلاً؟",
+          "ru": "Как стать дилером?"
+        },
+        "cevap": {
+          "tr": "Bayilik sayfasındaki başvuru formunu doldurun. Başvurunuz değerlendirildikten sonra size bayi girişi bilgileri iletilir.",
+          "en": "Fill in the application form on the Become a Dealer page. Once your application is approved, you will receive your dealer login details.",
+          "ar": "املأ نموذج الطلب في صفحة «كن وكيلاً». بعد الموافقة على طلبك ستصلك بيانات دخول الوكلاء.",
+          "ru": "Заполните заявку на странице «Стать дилером». После одобрения вы получите данные для входа."
+        }
+      },
+      {
+        "id": "sss-5",
+        "soru": {
+          "tr": "Yurt dışına satış yapıyor musunuz?",
+          "en": "Do you export?",
+          "ar": "هل تصدّرون إلى الخارج؟",
+          "ru": "Вы экспортируете продукцию?"
+        },
+        "cevap": {
+          "tr": "Evet. MAX-FİT ürünleri yurt içinde ve yurt dışında bayilikler aracılığıyla satılmaktadır. İhracat talepleriniz için iletişim formunu veya teklif listesini kullanabilirsiniz.",
+          "en": "Yes. MAX-FİT products are sold through dealers in Türkiye and abroad. For export enquiries please use the contact form or the quote list.",
+          "ar": "نعم. تُباع منتجات MAX-FİT عبر وكلاء داخل تركيا وخارجها. لطلبات التصدير استخدم نموذج التواصل أو قائمة العروض.",
+          "ru": "Да. Продукция MAX-FİT продаётся через дилеров в Турции и за рубежом. По вопросам экспорта используйте форму обратной связи или список запроса."
+        }
+      },
+      {
+        "id": "sss-6",
+        "soru": {
+          "tr": "Fason (private label) üretim yapıyor musunuz?",
+          "en": "Do you offer private label production?",
+          "ar": "هل تقدّمون التصنيع بعلامتكم التجارية الخاصة؟",
+          "ru": "Производите ли вы продукцию под собственной маркой клиента?"
+        },
+        "cevap": {
+          "tr": "Evet. Sizin spesifikasyonlarınıza veya bizim geliştirdiğimiz spesifikasyonlara göre, karşılıklı imzalanan fason üretim sözleşmesi kapsamında üretim yapıyoruz. Ayrıntılar için Fason Üretim sayfasına bakın.",
+          "en": "Yes. We manufacture to your specifications or ours under a mutually signed contract. See the Private Label page for details.",
+          "ar": "نعم. ننتج وفق مواصفاتك أو مواصفاتنا بموجب عقد موقّع بين الطرفين. راجع صفحة «علامتك التجارية» للتفاصيل.",
+          "ru": "Да. Мы производим по вашим или нашим спецификациям на основании взаимно подписанного договора. Подробнее — на странице «Собственная марка»."
+        }
+      },
+      {
+        "id": "sss-7",
+        "soru": {
+          "tr": "Güvenlik Bilgi Formu (SDS) ve Teknik Bilgi Formu (TDS) alabilir miyim?",
+          "en": "Can I get the Safety Data Sheet (SDS) and Technical Data Sheet (TDS)?",
+          "ar": "هل يمكنني الحصول على صحيفة بيانات السلامة (SDS) والبيانات الفنية (TDS)؟",
+          "ru": "Можно получить паспорт безопасности (SDS) и техническое описание (TDS)?"
+        },
+        "cevap": {
+          "tr": "Belgesi yüklenmiş ürünlerde ürün sayfasından indirebilirsiniz. Diğer ürünler için ürün sayfasındaki “Belge talep edin” bağlantısıyla bize yazın.",
+          "en": "Where available, you can download them from the product page. For other products, use the “Request documents” link on the product page.",
+          "ar": "عند توفّرها يمكنك تنزيلها من صفحة المنتج. وللمنتجات الأخرى استخدم رابط «طلب المستندات» في صفحة المنتج.",
+          "ru": "Если документы загружены, их можно скачать на странице товара. Для остальных товаров воспользуйтесь ссылкой «Запросить документы»."
+        }
+      },
+      {
+        "id": "sss-8",
+        "soru": {
+          "tr": "Ürün görselleri gerçek ürünle aynı mı?",
+          "en": "Do the product images match the actual products?",
+          "ar": "هل تطابق صور المنتجات المنتجات الفعلية؟",
+          "ru": "Соответствуют ли изображения реальным товарам?"
+        },
+        "cevap": {
+          "tr": "Görseller ürün kataloğumuzdan alınmıştır; ambalaj tasarımı ve etiket bilgileri güncellenebilir. Kesin bilgi için lütfen bizimle iletişime geçin.",
+          "en": "Images are taken from our product catalogue; packaging design and label details may be updated. Please contact us for exact information.",
+          "ar": "الصور مأخوذة من كتالوج منتجاتنا، وقد يتم تحديث تصميم العبوة ومعلومات الملصق. يرجى التواصل معنا للحصول على معلومات دقيقة.",
+          "ru": "Изображения взяты из нашего каталога; дизайн упаковки и данные этикетки могут обновляться. Точную информацию уточняйте у нас."
+        }
+      }
+    ],
+    "katalogPdf": "/katalog/max-fit-urun-katalogu.pdf"
+  }
+}

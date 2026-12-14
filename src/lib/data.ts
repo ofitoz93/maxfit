@@ -7,6 +7,8 @@ import { DEFAULT_SETTINGS } from "./defaults";
 /** Herkese açık sayfaların okuduğu, önbelleğe alınmış veriler. Panel kaydında temizlenir. */
 
 const TAG = "catalog";
+// Vercel veri önbelleği yayınlar arasında kalıcıdır; her yeni yayın kendi anahtarını kullanır.
+const BUILD = process.env.VERCEL_DEPLOYMENT_ID ?? "local";
 
 export const getProducts = unstable_cache(
   async (): Promise<Product[]> => {
@@ -16,7 +18,7 @@ export const getProducts = unstable_cache(
       .map(hideUnapproved)
       .sort((a, b) => a.sira - b.sira);
   },
-  ["products-v2"],
+  ["products-v3", BUILD],
   { tags: [TAG] },
 );
 
@@ -34,13 +36,13 @@ function hideUnapproved(p: Product): Product {
 
 export const getCategories = unstable_cache(
   async (): Promise<Category[]> => (await db.list("categories")).sort((a, b) => a.sira - b.sira),
-  ["categories-v2"],
+  ["categories-v3", BUILD],
   { tags: [TAG] },
 );
 
 export const getSettings = unstable_cache(
   async (): Promise<Settings> => ({ ...DEFAULT_SETTINGS, ...((await db.get("settings", "site")) ?? {}) }),
-  ["settings-v2"],
+  ["settings-v3", BUILD],
   { tags: [TAG] },
 );
 

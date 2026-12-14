@@ -18,4 +18,6 @@ export const DEFAULT_SETTINGS: Settings = {
   katalogPdf: "/katalog/max-fit-urun-katalogu.pdf",
 };
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+// Öncelik: elle girilen adres → Vercel'in üretim alan adı → yerel
+const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || (vercelUrl ? `https://${vercelUrl}` : "http://localhost:3000")).replace(/\/$/, "");

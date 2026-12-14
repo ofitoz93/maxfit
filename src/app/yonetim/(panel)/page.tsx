@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { list } from "@/lib/db";
-import { refreshSite } from "../actions";
+import { isSupabase, list } from "@/lib/db";
+import { loadCatalog, refreshSite } from "../actions";
 
 export const metadata = { title: "Özet" };
 
@@ -28,6 +28,18 @@ export default async function Dashboard() {
           </button>
         </form>
       </div>
+      {!isSupabase() && process.env.VERCEL && (
+        <p role="alert" className="mb-6 rounded-xl border border-orange bg-orange/10 p-4 text-sm font-semibold">
+          Veritabanı bağlı değil: ürünler koda gömülü katalogdan gösteriliyor. Değişiklikler ve form talepleri kaydedilemez. Vercel ortam değişkenlerine
+          NEXT_PUBLIC_SUPABASE_URL ve SUPABASE_SERVICE_ROLE_KEY ekleyip yeniden yayınlayın.
+        </p>
+      )}
+      {isSupabase() && products.length === 0 && (
+        <form action={loadCatalog} className="mb-6 rounded-xl border border-orange bg-orange/10 p-4">
+          <p className="mb-3 text-sm font-semibold">Veritabanı boş. Katalogdaki 75 ürünü, kategorileri ve ayarları tek seferde yükleyin.</p>
+          <button className="rounded-md bg-orange px-4 py-2 text-sm font-bold text-ink hover:bg-orange-hover">Katalog ürünlerini yükle</button>
+        </form>
+      )}
       <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
         {cards.map((c) => (
           <li key={c.label}>

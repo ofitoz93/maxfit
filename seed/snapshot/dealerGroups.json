@@ -1,0 +1,17 @@
+{
+  "standart": {
+    "id": "standart",
+    "ad": "Standart Bayi",
+    "iskonto": 0
+  },
+  "a-grubu": {
+    "id": "a-grubu",
+    "ad": "A Grubu",
+    "iskonto": 0
+  },
+  "ihracat": {
+    "id": "ihracat",
+    "ad": "İhracat",
+    "iskonto": 0
+  }
+}

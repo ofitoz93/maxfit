@@ -3,11 +3,17 @@ import { promises as fs } from "fs";
 import path from "path";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import type { CollectionName, Collections } from "./types";
+import products from "../../seed/snapshot/products.json";
+import categories from "../../seed/snapshot/categories.json";
+import settings from "../../seed/snapshot/settings.json";
+import dealerGroups from "../../seed/snapshot/dealerGroups.json";
 
 /**
  * Basit belge deposu. İki mod:
  *  - Supabase (NEXT_PUBLIC_SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY tanımlıysa): "documents" tablosu
  *  - Yerel (geliştirme): .data/<koleksiyon>.json dosyaları
+ * Yerel dosya yoksa (ör. veritabanı henüz bağlanmamış canlı site) koda gömülü katalog verisi okunur;
+ * böylece site ürünlerle açılır. Canlıda kayıt yapabilmek için Supabase gerekir.
  * Tüm veriler sunucu tarafında okunur/yazılır; tarayıcı veritabanına doğrudan erişmez.
  */
 
@@ -29,11 +35,19 @@ function sb() {
 
 type Row<C extends CollectionName> = { id: string; data: Collections[C] };
 
+/** Katalogdan üretilmiş başlangıç verisi (seed/snapshot). */
+export const SNAPSHOT = { products, categories, settings, dealerGroups } as unknown as {
+  [C in "products" | "categories" | "settings" | "dealerGroups"]: Record<string, Collections[C]>;
+};
+
 async function readLocal<C extends CollectionName>(col: C): Promise<Record<string, Collections[C]>> {
   try {
     return JSON.parse(await fs.readFile(path.join(LOCAL_DIR, `${col}.json`), "utf8"));
   } catch (e) {
-    if ((e as NodeJS.ErrnoException).code === "ENOENT") return {};
+    if ((e as NodeJS.ErrnoException).code === "ENOENT") {
+      const snap = (SNAPSHOT as Record<string, unknown>)[col];
+      return structuredClone(snap ?? {}) as Record<string, Collections[C]>;
+    }
     throw e;
   }
 }
