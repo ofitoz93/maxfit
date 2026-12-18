@@ -29,15 +29,12 @@ export function ProductCard({ p, locale, cta, eager = false }: { p: ProductCardD
         </span>
       </div>
       <div className="flex flex-1 flex-col gap-2 border-t-2 border-orange p-4">
-        {(() => {
-          // Altta her zaman İngilizce ad; üstteki ad zaten İngilizceyse (çeviri onaysız) Türkçe ad gösterilir
-          const [text, lang] = p.nameEn !== p.name ? [p.nameEn, "en"] : p.nameTr !== p.name ? [p.nameTr, "tr"] : ["", ""];
-          return text ? (
-            <p lang={lang} dir="ltr" className="text-center text-[0.8rem] font-semibold leading-snug text-steel">
-              {text}
-            </p>
-          ) : null;
-        })()}
+        {/* Altta her zaman İngilizce ad (üstteki ad zaten İngilizceyse tekrar edilmez) */}
+        {p.nameEn !== p.name && (
+          <p lang="en" dir="ltr" className="text-center text-[0.8rem] font-semibold leading-snug text-steel">
+            {p.nameEn}
+          </p>
+        )}
         <ul className="mt-auto flex flex-wrap gap-1.5" aria-label="Hacim">
           {p.sizes.map((s) => (
             <li key={s} className="rounded border border-line bg-paper px-1.5 py-0.5 text-[0.7rem] font-semibold text-steel" dir="ltr">
