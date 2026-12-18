@@ -18,16 +18,18 @@ export const getProducts = unstable_cache(
       .map(hideUnapproved)
       .sort((a, b) => a.sira - b.sira);
   },
-  ["products-v3", BUILD],
+  ["products-v4", BUILD],
   { tags: [TAG] },
 );
 
-/** Onaylanmamış (taslak) AR/RU ürün metinleri sitede gösterilmez; yerine İngilizce metin çıkar. */
+/**
+ * Onaylanmamış (taslak) AR/RU ürün AÇIKLAMALARI sitede gösterilmez; yerine İngilizce metin çıkar.
+ * Ürün ADLARI taslak olsa da gösterilir (kutu görselindeki yazıyla tutarlı olsun diye).
+ */
 function hideUnapproved(p: Product): Product {
   const out = { ...p, ad: { ...p.ad }, aciklama: { ...p.aciklama } };
   for (const l of ["ar", "ru"] as const) {
     if (p.ceviri[l] !== "onayli") {
-      delete out.ad[l];
       delete out.aciklama[l];
     }
   }
@@ -36,13 +38,13 @@ function hideUnapproved(p: Product): Product {
 
 export const getCategories = unstable_cache(
   async (): Promise<Category[]> => (await db.list("categories")).sort((a, b) => a.sira - b.sira),
-  ["categories-v3", BUILD],
+  ["categories-v4", BUILD],
   { tags: [TAG] },
 );
 
 export const getSettings = unstable_cache(
   async (): Promise<Settings> => ({ ...DEFAULT_SETTINGS, ...((await db.get("settings", "site")) ?? {}) }),
-  ["settings-v3", BUILD],
+  ["settings-v4", BUILD],
   { tags: [TAG] },
 );
 
