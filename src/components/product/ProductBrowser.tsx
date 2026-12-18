@@ -236,11 +236,15 @@ function MiniCard({ p, eager }: { p: ProductCardData; eager: boolean }) {
         </span>
       </div>
       <div className="flex flex-1 flex-col gap-2 border-t-2 border-orange p-3 sm:p-4">
-        {p.nameEn !== p.name && (
-          <p lang="en" dir="ltr" className="text-center text-[0.8rem] font-semibold leading-snug text-steel">
-            {p.nameEn}
-          </p>
-        )}
+        {(() => {
+          // Altta her zaman İngilizce ad; üstteki ad zaten İngilizceyse (çeviri onaysız) Türkçe ad gösterilir
+          const [text, lang] = p.nameEn !== p.name ? [p.nameEn, "en"] : p.nameTr !== p.name ? [p.nameTr, "tr"] : ["", ""];
+          return text ? (
+            <p lang={lang} dir="ltr" className="text-center text-[0.8rem] font-semibold leading-snug text-steel">
+              {text}
+            </p>
+          ) : null;
+        })()}
         <ul className="mt-auto flex flex-wrap gap-1" aria-label={m.common.sizes}>
           {p.sizes.map((s) => (
             <li key={s} className="rounded border border-line bg-paper px-1.5 py-0.5 text-[0.68rem] font-semibold text-steel" dir="ltr">
