@@ -10,6 +10,7 @@ import { trTitle } from "@/lib/text";
 import { PageHero } from "@/components/PageHero";
 import { Gallery } from "@/components/product/Gallery";
 import { AddToQuote } from "@/components/product/AddToQuote";
+import { mainImage } from "@/lib/localized";
 import { ProductCard } from "@/components/product/ProductCard";
 import { IconFile } from "@/components/Icons";
 
@@ -38,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     rest: [slug],
     title: `${name}${sizes ? ` – ${sizes}` : ""}`,
     description: `${cat ? pick(cat.ad, locale) + " · " : ""}${pick(p.aciklama, locale)}`,
-    image: p.gorsel.ana,
+    image: mainImage(p, locale),
   });
 }
 
@@ -56,7 +57,7 @@ export default async function ProductPage({ params }: Props) {
   const unit = (u: keyof typeof m.common.unit) => m.common.unit[u];
   const packLabel = (n: number | null, u: "adet" | "paket" | "set") => (n == null ? "—" : `${n} ${unit(u)}`);
   const images = [
-    ...(p.gorsel.ana ? [{ src: p.gorsel.ana, alt: name }] : []),
+    ...(mainImage(p, locale) ? [{ src: mainImage(p, locale)!, alt: name }] : []),
     ...p.gorsel.galeri.map((g) => ({ src: g.src, alt: g.alt ? `${name} – ${g.alt}` : name })),
   ];
   const related = all.filter((x) => x.kategori === p.kategori && x.id !== p.id).slice(0, 4);
@@ -119,7 +120,7 @@ export default async function ProductPage({ params }: Props) {
                 productId={p.id}
                 slug={p.slug}
                 name={name}
-                image={p.gorsel.ana}
+                image={mainImage(p, locale)}
                 variants={p.varyantlar.map((v) => ({
                   id: v.id,
                   name: trTitle(v.ad),

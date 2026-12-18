@@ -8,6 +8,7 @@ import { getCategories, getProducts, getSettings } from "@/lib/data";
 import { abs, jsonLd, pageMeta } from "@/lib/seo";
 import { toCard } from "@/lib/view";
 import { telHref } from "@/lib/contact";
+import { mainImage } from "@/lib/localized";
 import { ProductCard } from "@/components/product/ProductCard";
 import { IconArrow, IconDownload } from "@/components/Icons";
 
@@ -101,7 +102,7 @@ export default async function Home({ params }: Props) {
               ][i];
               return (
                 <div key={p!.id} className={`absolute aspect-[1/2] ${pos}`}>
-                  <Image src={p!.gorsel.ana!} alt="" fill sizes="240px" preload={i === 2} className="object-contain drop-shadow-[0_20px_30px_rgba(0,0,0,0.55)]" />
+                  <Image src={mainImage(p!, locale)!} alt="" fill sizes="240px" preload={i === 2} className="object-contain drop-shadow-[0_20px_30px_rgba(0,0,0,0.55)]" />
                 </div>
               );
             })}

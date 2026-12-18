@@ -1,5 +1,6 @@
 import { pick, type Locale } from "@/i18n/config";
 import { fold } from "./text";
+import { mainImage } from "./localized";
 import type { Category, Product } from "./types";
 
 /** Ürün listesi/arama için tarayıcıya gönderilen hafif ürün özeti (fiyat İÇERMEZ). */
@@ -32,7 +33,7 @@ export function toCard(p: Product, locale: Locale, cats: Category[]): ProductCar
     category: p.kategori,
     categoryName: cat ? pick(cat.ad, locale) : p.kategori,
     sizes,
-    image: p.gorsel.ana,
+    image: mainImage(p, locale),
     variants: p.varyantlar.map((v) => ({ id: v.id, name: v.ad, size: [v.olcu, v.ozellik].filter(Boolean).join(" – ") })),
     // Arama: tüm dillerdeki adlar + diğer adlar + varyant adları + açıklama
     search: fold(
