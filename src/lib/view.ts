@@ -7,6 +7,8 @@ export type ProductCardData = {
   id: string;
   slug: string;
   name: string;
+  /** İngilizce ad (kartlarda her zaman altta gösterilir) */
+  nameEn: string;
   category: string;
   categoryName: string;
   sizes: string[];
@@ -23,6 +25,7 @@ export function toCard(p: Product, locale: Locale, cats: Category[]): ProductCar
     id: p.id,
     slug: p.slug,
     name,
+    nameEn: p.ad.en || name,
     category: p.kategori,
     categoryName: cat ? pick(cat.ad, locale) : p.kategori,
     sizes,

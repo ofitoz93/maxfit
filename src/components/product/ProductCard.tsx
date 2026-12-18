@@ -6,6 +6,13 @@ import type { ProductCardData } from "@/lib/view";
 export function ProductCard({ p, locale, cta, eager = false }: { p: ProductCardData; locale: Locale; cta: string; eager?: boolean }) {
   return (
     <article className="group relative flex flex-col overflow-hidden rounded-xl border border-line bg-white transition hover:-translate-y-0.5 hover:border-orange/60 hover:shadow-xl">
+      <div className="border-b border-line bg-ink px-3 py-2.5 text-center">
+        <h3 className="font-display text-[0.95rem] leading-snug text-white sm:text-[1.02rem]">
+          <Link href={href(locale, "product", p.slug)} className="after:absolute after:inset-0 focus:outline-none">
+            {p.name}
+          </Link>
+        </h3>
+      </div>
       <div className="product-stage relative aspect-[4/5] overflow-hidden">
         {p.image ? (
           <Image
@@ -22,11 +29,11 @@ export function ProductCard({ p, locale, cta, eager = false }: { p: ProductCardD
         </span>
       </div>
       <div className="flex flex-1 flex-col gap-2 border-t-2 border-orange p-4">
-        <h3 className="font-display text-[1.05rem] leading-snug">
-          <Link href={href(locale, "product", p.slug)} className="after:absolute after:inset-0 focus:outline-none">
-            {p.name}
-          </Link>
-        </h3>
+        {p.nameEn !== p.name && (
+          <p lang="en" dir="ltr" className="text-center text-[0.8rem] font-semibold leading-snug text-steel">
+            {p.nameEn}
+          </p>
+        )}
         <ul className="mt-auto flex flex-wrap gap-1.5" aria-label="Hacim">
           {p.sizes.map((s) => (
             <li key={s} className="rounded border border-line bg-paper px-1.5 py-0.5 text-[0.7rem] font-semibold text-steel" dir="ltr">
